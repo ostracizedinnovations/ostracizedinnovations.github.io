@@ -9,12 +9,19 @@
           "lines": [
             "WALKn speaks Korean: on a phone set to Korean, Home, the Tailor, the inventory, Leaders, Profile, the tutorial and every notification are in Korean. Spot a mistake? Settings > Improve the translation.",
             "Stat point advice: the stat each point does the most for is marked with its gain, and with 2 or more points SUGGEST places them all the recommended way for you to confirm (CLEAR takes them back)."
+          ],
+          "ko": [
+            "WALKn이 한국어를 지원합니다. 휴대폰 언어가 한국어이면 홈, 제작, 인벤토리, 순위, 프로필, 튜토리얼과 모든 알림이 한국어로 표시됩니다. 번역 오류를 발견하셨나요? 설정 > 번역 개선하기에서 알려 주세요.",
+            "스탯 포인트 추천: 포인트 하나로 가장 크게 오르는 스탯에 상승량이 표시되며, 포인트가 2개 이상이면 추천 버튼이 모든 포인트를 추천대로 배치해 확인을 기다립니다(초기화 버튼으로 되돌릴 수 있습니다)."
           ]
         },
         {
           "heading": "Fixed",
           "lines": [
             "The stat page no longer overlaps on small phones with large text, a two-digit points count no longer squeezes its badge, and the spend popup scrolls so HOLD TO SPEND is never cut off."
+          ],
+          "ko": [
+            "작은 휴대폰에서 큰 글꼴을 쓸 때 스탯 화면이 겹치지 않으며, 두 자리 포인트 수가 배지를 좁히지 않고, 사용 팝업을 스크롤할 수 있어 길게 눌러 사용 버튼이 잘리지 않습니다."
           ]
         }
       ]

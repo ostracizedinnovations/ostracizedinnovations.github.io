@@ -1,6 +1,35 @@
 {
-  "latest": "3.0.0",
+  "latest": "3.0.3",
   "releases": [
+    {
+      "version": "3.0.3",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Every Founder now gets the Founder shoe, whatever their lifetime steps. If your 3.0 Founder pack left it out, it is waiting in your Gear Collection.",
+            "Tapping a shoe on the Leaders podium opens a card in the app's new look: the gold frame, the shoe's rarity in its color and its level gem.",
+            "Lace and charm effects show their own icons in the Gear Collection, and a missing one shows its shape."
+          ],
+          "ko": [
+            "이제 누적 걸음 수와 관계없이 모든 파운더가 파운더 신발을 받습니다. 3.0 파운더 팩에 빠져 있었다면 장비 컬렉션에서 기다리고 있습니다.",
+            "순위 시상대의 신발을 누르면 앱의 새 디자인으로 된 카드가 열립니다: 금색 테두리, 등급 색상의 신발 이름, 레벨 보석.",
+            "장비 컬렉션에서 끈과 참 효과가 각자의 아이콘으로 보이며, 아직 찾지 못한 효과는 실루엣으로 보입니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "You can repair your shoe at any damage: a blue REPAIR key under the damage dial on Home shows the Foot Prints price and time, which scale with your shoe's level, tier and damage.",
+            "Your level badge now shows its XP: the LEVEL plate under it fills gold as your shoe walks toward its next level."
+          ],
+          "ko": [
+            "이제 손상 정도와 관계없이 신발을 수리할 수 있습니다: 홈의 손상 다이얼 아래 파란색 수리 버튼에 풋프린트 비용과 시간이 표시되며, 신발의 레벨, 티어, 손상 정도에 따라 달라집니다.",
+            "레벨 배지가 경험치를 보여 줍니다: 신발이 다음 레벨에 가까워질수록 배지 아래 레벨 판이 금색으로 채워집니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.0.0",
       "sections": [

@@ -1,6 +1,45 @@
 {
-  "latest": "3.0.4",
+  "latest": "3.0.5",
   "releases": [
+    {
+      "version": "3.0.5",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Home shows your shoe's real name and tier: it follows the model you wear and the tier you reach, and reads Beginner only on the starter shoe.",
+            "The repair speed-up card shows the wrench, like the repair key on Home.",
+            "The tutorial's Tier Up chapter shows the tier-up star.",
+            "Tapping an item in Gear no longer draws a white box around it.",
+            "Found uses the current rarity colors and shows every shoe model in its standard grey."
+          ],
+          "ko": [
+            "홈에 신발의 실제 이름과 등급이 표시됩니다: 신고 있는 모델과 도달한 등급을 따르며, 기본 신발일 때만 초보자로 표시됩니다.",
+            "수리 속도 높이기 카드에 홈의 수리 버튼처럼 렌치가 표시됩니다.",
+            "튜토리얼의 티어 업 장에 티어 업 별이 표시됩니다.",
+            "장비에서 아이템을 눌러도 더 이상 흰 테두리가 생기지 않습니다.",
+            "발견 화면이 현재 등급 색상을 사용하며, 모든 신발 모델을 기본 회색으로 보여 줍니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Home: your shoe's level bonus is bigger, with your lace and charm effects beside it; tap any of them to see what it does in real numbers.",
+            "Gear: the worn shoe's card shows the lace and charm it wears and each one's effect; tap one to see what it does.",
+            "Found opens faster, and tapping an effect there says what it does.",
+            "Gold dots on Gear's side tabs mark a new lace, charm or look.",
+            "Player card: the shoe is bigger and stands on one seamless stage."
+          ],
+          "ko": [
+            "홈: 신발의 레벨 보너스가 더 커졌고 옆에 끈과 참 효과가 표시됩니다. 눌러서 실제 수치로 효과를 확인하세요.",
+            "장비: 신고 있는 신발 카드에 장착한 끈과 참, 각각의 효과가 표시됩니다. 눌러서 효과를 확인하세요.",
+            "발견 화면이 더 빨리 열리며, 효과를 누르면 무엇을 하는지 알려 줍니다.",
+            "장비 옆 탭의 금색 점이 새 끈, 참, 모양을 알려 줍니다.",
+            "플레이어 카드: 신발이 더 커지고 하나로 이어진 무대 위에 섭니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.0.4",
       "sections": [

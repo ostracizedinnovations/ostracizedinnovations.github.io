@@ -1,6 +1,52 @@
 {
-  "latest": "2.29.0",
+  "latest": "3.0.0",
   "releases": [
+    {
+      "version": "3.0.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "WALKn 3.0: a fresh start. Your shoe, items, crates, keys, gems and Foot Prints begin again; your steps, streaks, badges, goal and every look, model and effect you found stay with you.",
+            "Returning walkers get the Founder pack: the Founder badge and frame, 3 Uncommon crates already counting down, a Common Crate Key, a free lace effect, and the Founder shoe at 1,000,000 lifetime steps.",
+            "Crates now hold looks, Crate Keys, shoe models and charm figures, lace and charm effects, and Rarity Gems; better crates lean to the rare ones.",
+            "Lace and charm effects pay on your walk: more Foot Prints, better crate chances and cheaper tier ups, even with the app closed. Your shoe's level opens the better effect tiers.",
+            "The Gear Collection, a FOUND key in your inventory, shows everything you can find and where each find came from.",
+            "Home lists every alert together, worst first, and your shoe now shows wear as it takes damage. A repair makes it look new again.",
+            "A new crate opening, a new bottom bar, a redrawn tutorial, and warm dark windows across the app."
+          ],
+          "ko": [
+            "WALKn 3.0: 새로운 시작입니다. 신발, 아이템, 상자, 열쇠, 보석, 발자국은 다시 시작하고, 걸음 수, 연속 기록, 배지, 목표, 그리고 찾은 모든 외형, 모델, 효과는 그대로 남습니다.",
+            "돌아온 워커에게 파운더 팩을 드립니다: 파운더 배지와 프레임, 이미 잠금 해제가 진행 중인 언커먼 상자 3개, 커먼 상자 열쇠 1개, 무료 끈 효과, 그리고 누적 1,000,000걸음에 파운더 신발.",
+            "이제 상자에서 외형, 상자 열쇠, 신발 모델과 참 피규어, 끈과 참 효과, 희귀 보석이 나오며, 좋은 상자일수록 희귀한 것이 더 잘 나옵니다.",
+            "끈과 참 효과가 걸을 때 바로 적용됩니다: 앱을 닫아도 더 많은 발자국, 더 높은 상자 확률, 더 저렴한 티어 업. 신발 레벨이 오르면 더 좋은 효과 등급이 열립니다.",
+            "인벤토리의 '발견' 키, 장비 컬렉션에서 찾을 수 있는 모든 것과 각각을 어디서 찾았는지 볼 수 있습니다.",
+            "홈에서 모든 알림을 가장 중요한 것부터 한곳에 보여 주고, 신발이 손상될수록 낡아 보입니다. 수리하면 다시 새것처럼 보입니다.",
+            "새로운 상자 열기, 새로운 하단 바, 새로 그린 튜토리얼, 그리고 앱 전체의 따뜻한 어두운 창."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Repairs and restyles cost Foot Prints only: Repair Kits and Redesign Kits are gone.",
+            "Profile > Stats and your player card light up your week: green goal days, gold for your best, a dashed goal line."
+          ],
+          "ko": [
+            "수리와 리스타일은 이제 발자국만 듭니다: 수리 키트와 리디자인 키트는 사라졌습니다.",
+            "프로필 > 통계와 플레이어 카드에서 한 주를 한눈에: 목표를 달성한 날은 초록, 최고 기록은 금색, 점선은 목표입니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The tracking notification follows your phone's language, and many Korean, small-screen and large-text layouts are fixed."
+          ],
+          "ko": [
+            "추적 알림이 휴대폰 언어를 따르며, 한국어, 작은 화면, 큰 글씨 화면의 여러 배치 문제를 고쳤습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "2.29.0",
       "sections": [

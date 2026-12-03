@@ -1,6 +1,37 @@
 {
-  "latest": "3.0.3",
+  "latest": "3.0.4",
   "releases": [
+    {
+      "version": "3.0.4",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Home's damage line no longer says a repair is due at a set damage: you can repair at any damage, so it shows your full earnings instead.",
+            "Gear > Shoes: EQUIPPED moves to the model you put on right away, and Home shows a restyled print or finish at once."
+          ],
+          "ko": [
+            "홈의 손상 표시가 더 이상 정해진 손상에서 수리가 필요하다고 알리지 않습니다: 손상 정도와 관계없이 수리할 수 있으므로 대신 전체 수익을 보여 줍니다.",
+            "장비 > 신발: 다른 모델을 신으면 장착됨 표시가 바로 옮겨 가며, 홈에도 바꾼 무늬나 마감이 즉시 보입니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Double today's reward sits on your goal: once it is hit, the gold EARNED plate becomes WATCH AD x2 (a small x hides it for the day), so Home no longer scrolls.",
+            "Found sorts looks into Colors, Designs and Materials for shoes, laces and charms, each under its own heading and count.",
+            "XP fills a gold ring around your level badge, clockwise from the top; the whole ring lights up when a level up is ready.",
+            "What's new on the update card opens in a card over Home instead of pushing Home down; tap anywhere else to close it."
+          ],
+          "ko": [
+            "오늘 보상 2배가 목표 영역으로 옮겨졌습니다: 목표를 달성하면 금색 획득 판이 광고 보기 x2 버튼이 되며(작은 x로 오늘은 숨길 수 있음), 홈이 더 이상 스크롤되지 않습니다.",
+            "발견 화면에서 신발, 끈, 참의 모양이 색상, 디자인, 소재로 나뉘어 각각의 제목과 개수 아래에 표시됩니다.",
+            "경험치가 레벨 배지 둘레의 금색 고리를 위에서부터 시계 방향으로 채우며, 레벨 업 준비가 되면 고리 전체가 빛납니다.",
+            "업데이트 카드의 업데이트 내용이 홈을 밀어내지 않고 홈 위의 카드로 열립니다. 다른 곳을 누르면 닫힙니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.0.3",
       "sections": [

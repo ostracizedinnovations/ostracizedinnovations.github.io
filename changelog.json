@@ -1,6 +1,60 @@
 {
-  "latest": "3.0.5",
+  "latest": "3.1.0",
   "releases": [
+    {
+      "version": "3.1.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Christmas world event: every walker's steps help Santa deliver 5 gifts; the gift medallion on Home shows how close the world is.",
+            "Every walker gets each event prize as the world reaches it: the CHRISTMAS 2026 badge and title, the Christmas Lights border, the Santa rope lace, Santa's Gift Sack charm and the Christmas 2026 shoe.",
+            "Gift Wrap on Santa's Gift Sack charm: every 10th crate lands one tier higher, wrapped as a present on the crate bar.",
+            "Cocoa Break on Santa's rope lace: repairs finish 70% faster.",
+            "Pick a border for your shoe card from the key on Home's shoe card.",
+            "Gem Tier Up: tap a gem to trade 3 gems and Foot Prints for a roll at one gem of the next tier.",
+            "A goal you keep missing gets a Goal Check-in suggesting one at your pace."
+          ],
+          "ko": [
+            "크리스마스 월드 이벤트: 모든 워커의 걸음이 산타의 선물 5개 배달을 돕습니다. 홈의 선물 메달이 전 세계 진행 상황을 보여 줍니다.",
+            "전 세계가 목표에 도달할 때마다 모든 워커가 이벤트 보상을 받습니다: 크리스마스 2026 배지와 칭호, 크리스마스 조명 테두리, 산타 로프 끈, 산타의 선물 자루 참, 크리스마스 2026 신발.",
+            "산타의 선물 자루 참의 선물 포장: 10번째 상자마다 한 등급 높은 상자가 나오고, 상자 바에 선물로 포장되어 도착합니다.",
+            "산타 로프 끈의 코코아 타임: 수리가 70% 더 빨리 끝납니다.",
+            "홈 신발 카드의 버튼으로 신발 카드 테두리를 고르세요.",
+            "젬 티어 업: 젬을 눌러 젬 3개와 풋프린트로 다음 등급 젬 1개에 도전하세요.",
+            "계속 놓치는 목표에는 내 페이스에 맞는 목표를 제안하는 목표 점검 알림이 옵니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "A Walk Boost now doubles your crate chance, alongside 2x Foot Prints and experience.",
+            "New crate reveal and prize cards, and new Foot Print rewards on the Steps leaderboard.",
+            "Level-up and repair timer keys show the ads left and how much one ad saves.",
+            "Special shoes carry a SPECIAL EVENT title, and a lifted shoe on Leaders shows its effects."
+          ],
+          "ko": [
+            "워크 부스트가 이제 풋프린트와 경험치 2배와 함께 상자 확률도 2배로 올립니다.",
+            "새 상자 공개 카드와 보상 카드, 그리고 걸음 순위표의 새 풋프린트 보상.",
+            "레벨 업과 수리 타이머 버튼에 남은 광고 수와 광고 한 번으로 줄어드는 시간이 표시됩니다.",
+            "스페셜 신발에 스페셜 이벤트 칭호가 붙고, 순위표에서 들어 올린 신발에 효과가 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The whole shoe shows on the player card.",
+            "Restyling a shoe changes only that shoe.",
+            "Lace prints line up with the cord on item cards."
+          ],
+          "ko": [
+            "플레이어 카드에 신발 전체가 표시됩니다.",
+            "신발 스타일을 바꾸면 그 신발만 바뀝니다.",
+            "아이템 카드에서 끈 무늬가 끈에 맞게 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.0.5",
       "sections": [

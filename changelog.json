@@ -1,6 +1,37 @@
 {
-  "latest": "3.1.1",
+  "latest": "3.1.2",
   "releases": [
+    {
+      "version": "3.1.2",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "On Gear's FOUND tab, tapping an item opens a small popup with its details: how and when you found it, or which crates hold it, and what an effect does.",
+            "Gear and the border picker open without a stall the first time."
+          ],
+          "ko": [
+            "장비의 발견 탭에서 아이템을 누르면 작은 팝업에 세부 정보가 표시됩니다: 언제 어떻게 발견했는지, 또는 어떤 상자에서 나오는지, 그리고 효과의 기능.",
+            "장비와 테두리 선택 창이 처음 열 때도 멈추지 않습니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Gift Wrap now really lifts every 10th crate one tier higher, in every shoe.",
+            "The event window's HOW IT WORKS scrolls inside its own box, and its border gift shows the real Christmas Lights border.",
+            "The event medallion shows the next prize in front of the open present and no longer changes size on the shoe card.",
+            "The shoe on Home no longer blinks or stutters when its card changes."
+          ],
+          "ko": [
+            "선물 포장이 이제 모든 신발에서 10번째 상자마다 실제로 한 등급 높여 줍니다.",
+            "이벤트 창의 진행 방식이 자체 상자 안에서 스크롤되고, 테두리 선물에 실제 Christmas Lights 테두리가 표시됩니다.",
+            "이벤트 메달이 다음 보상을 열린 선물 앞에 보여 주고, 신발 카드에서 더 이상 크기가 바뀌지 않습니다.",
+            "홈의 신발이 카드가 바뀔 때 더 이상 깜박이거나 끊기지 않습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.1.1",
       "sections": [

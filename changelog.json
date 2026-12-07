@@ -1,6 +1,39 @@
 {
-  "latest": "3.1.0",
+  "latest": "3.1.1",
   "releases": [
+    {
+      "version": "3.1.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Christmas gifts are earned by event days walked (2,500 steps in a day): 1 day for the badge and border, 3 for the lace and charm, 5 for the shoe.",
+            "The event window explains how it works, shows each gift's days and how many you have walked, and counts your steps the moment you walk them.",
+            "Tap a gift in the event window to see its prize up close.",
+            "The Christmas event badge sits larger on the shoe card, and the 2026 badge has a new year stamp.",
+            "Full Heart is now Finish Line, with a new icon.",
+            "The shoe card border picker opens smoothly and previews the real border."
+          ],
+          "ko": [
+            "크리스마스 선물은 이벤트 참여 일수로 받습니다(하루 2,500걸음): 배지와 테두리는 1일, 끈과 참은 3일, 신발은 5일.",
+            "이벤트 창에서 진행 방식, 선물별 필요 일수와 내가 걸은 일수를 보여 주며, 걸음은 걷는 즉시 반영됩니다.",
+            "이벤트 창에서 선물을 눌러 보상을 크게 확인하세요.",
+            "크리스마스 이벤트 배지가 신발 카드에 더 크게 표시되고, 2026 배지에 새 연도 도장이 생겼습니다.",
+            "풀 하트가 새 아이콘과 함께 피니시 라인으로 바뀌었습니다.",
+            "신발 카드 테두리 선택 창이 부드럽게 열리고 실제 테두리를 미리 보여 줍니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Crate reveal cards and Leaders prize cards are solid again."
+          ],
+          "ko": [
+            "상자 공개 카드와 리더보드 보상 카드가 다시 불투명하게 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.1.0",
       "sections": [

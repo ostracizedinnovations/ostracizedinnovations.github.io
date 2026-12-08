@@ -1,6 +1,52 @@
 {
-  "latest": "3.2.1",
+  "latest": "3.3.0",
   "releases": [
+    {
+      "version": "3.3.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Christmas event badge: your walking rolls the ring up with a gold +N YOU, and other walkers' steps land as a white +N."
+          ],
+          "ko": [
+            "크리스마스 이벤트 배지: 내가 걸으면 금색 +N YOU와 함께 링이 차오르고, 다른 워커의 걸음은 흰색 +N으로 더해집니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "The Christmas Lights border picker and prize show your own shoe, with bigger tiles.",
+            "After a few seconds without a touch WALKN draws at 60 fps to save battery, and is back to full smoothness on your next touch.",
+            "Home at rest uses less graphics power.",
+            "Christmas event items show in SPECIAL EVENT rows and count toward your Collection.",
+            "Home and the tracking notification say earning is paused while a shoe levels up or is repaired."
+          ],
+          "ko": [
+            "크리스마스 조명 테두리 선택 화면과 상품에 내 신발이 보이고, 타일이 더 커졌습니다.",
+            "몇 초 동안 화면을 만지지 않으면 배터리를 아끼려고 60fps로 그리고, 다시 만지면 바로 최대 부드러움으로 돌아옵니다.",
+            "쉬고 있는 홈이 그래픽 성능을 덜 씁니다.",
+            "크리스마스 이벤트 아이템이 SPECIAL EVENT 줄에 보이고 컬렉션에 포함됩니다.",
+            "신발이 레벨업하거나 수리 중일 때 홈과 추적 알림에 획득이 멈췄다고 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The event window, border picker and your player card open fully drawn, with no stutter.",
+            "The border picker could open with only the charm.",
+            "A charm could stay a flat line sketch on Home.",
+            "A leveling shoe said FULL EARNINGS."
+          ],
+          "ko": [
+            "이벤트 창, 테두리 선택 화면, 내 플레이어 카드가 끊김 없이 완성된 채로 열립니다.",
+            "테두리 선택 화면이 참만 보인 채로 열릴 수 있던 문제를 고쳤습니다.",
+            "홈에서 참이 평평한 선 스케치로 남을 수 있던 문제를 고쳤습니다.",
+            "레벨업 중인 신발에 FULL EARNINGS라고 표시되던 문제를 고쳤습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.2.1",
       "sections": [

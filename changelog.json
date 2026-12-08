@@ -1,6 +1,36 @@
 {
-  "latest": "3.2.0",
+  "latest": "3.2.1",
   "releases": [
+    {
+      "version": "3.2.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Home opens whole at launch, with your shoe, charm and event medallion already drawn.",
+            "Popups, the Christmas event page, Stats and your player card open fully drawn, with no pop-in or spinner, and close more smoothly.",
+            "Found blueprints come first on Shoes, Laces and Charms, with quick links to each section.",
+            "Blueprint cards get the same dark header as your other gear.",
+            "The CHRISTMAS 2026 badge title reads CHRISTMAS in green and 2026 in red.",
+            "Home's event gift stays closed until you claim it, and the gifts move the same on Home and the event page.",
+            "The event page's How It Works is a small gold link that opens the rules in a popup.",
+            "Laces are plain Chalk cords until you restyle them.",
+            "Your own player card popup fits the card, with no empty space."
+          ],
+          "ko": [
+            "실행할 때 홈이 신발, 참, 이벤트 메달까지 모두 그려진 채로 한 번에 나타납니다.",
+            "팝업, 크리스마스 이벤트 페이지, 통계와 플레이어 카드가 늦게 뜨는 부분이나 로딩 표시 없이 완성된 채로 열리고, 더 부드럽게 닫힙니다.",
+            "신발, 끈, 참 탭에서 찾은 설계도가 맨 위에 오고, 각 구역으로 가는 바로가기가 생겼습니다.",
+            "설계도 카드가 다른 장비와 같은 어두운 머리띠를 씁니다.",
+            "CHRISTMAS 2026 배지 칭호가 CHRISTMAS는 초록, 2026은 빨강으로 표시됩니다.",
+            "홈의 이벤트 선물은 받기 전까지 닫혀 있고, 홈과 이벤트 페이지에서 선물이 똑같이 움직입니다.",
+            "이벤트 페이지의 이용 방법이 작은 금색 링크가 되어 규칙을 팝업으로 엽니다.",
+            "끈은 다시 꾸미기 전까지 무늬 없는 초크 끈입니다.",
+            "내 플레이어 카드 팝업이 카드 크기에 맞아 빈 공간이 없습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.2.0",
       "sections": [

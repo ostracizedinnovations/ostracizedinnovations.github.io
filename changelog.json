@@ -1,6 +1,50 @@
 {
-  "latest": "3.1.2",
+  "latest": "3.2.0",
   "releases": [
+    {
+      "version": "3.2.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Christmas gifts are claimed: when a gift opens and you have its event days, tap CLAIM on Home's event medallion or on the event page to open it and see where it went."
+          ],
+          "ko": [
+            "크리스마스 선물을 직접 받습니다: 선물이 열리고 이벤트 일수를 채웠다면 홈의 이벤트 메달이나 이벤트 페이지에서 받기를 눌러 열고 어디로 갔는지 확인하세요."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "The update notice is a chip in the top bar above STEPS TODAY; tap it to update, or its arrow for What's new.",
+            "The CHRISTMAS 2026 badge title shines Christmas red and green.",
+            "Home, Gear, Leaders, Profile, popups and the Christmas event page open and run much more smoothly.",
+            "The app opens faster: Home and your shoe appear sooner at launch."
+          ],
+          "ko": [
+            "업데이트 알림이 오늘 걸음 위 상단 바의 칩으로 옮겨졌습니다; 눌러서 업데이트하거나 화살표를 눌러 새로운 기능을 보세요.",
+            "CHRISTMAS 2026 배지 칭호가 크리스마스 빨강과 초록으로 빛납니다.",
+            "홈, 장비, 리더, 프로필, 팝업과 크리스마스 이벤트 페이지가 훨씬 부드럽게 열리고 움직입니다.",
+            "앱이 더 빨리 열립니다: 실행할 때 홈과 신발이 더 빨리 나타납니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Tapping a Crate Key in the inventory opens the Exchange.",
+            "Profile > Badges no longer goes blank after the Christmas badge is earned.",
+            "The shoe on Home no longer stays invisible until you leave and come back.",
+            "Rarity gems are back to their original emerald-cut art."
+          ],
+          "ko": [
+            "인벤토리에서 상자 열쇠를 누르면 교환소가 열립니다.",
+            "크리스마스 배지를 얻은 뒤 프로필 > 배지가 더 이상 비어 보이지 않습니다.",
+            "홈의 신발이 나갔다 돌아올 때까지 보이지 않던 문제가 해결되었습니다.",
+            "희귀도 보석이 원래의 에메랄드 컷 그림으로 돌아왔습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.1.2",
       "sections": [

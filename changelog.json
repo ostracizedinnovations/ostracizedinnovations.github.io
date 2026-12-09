@@ -1,6 +1,37 @@
 {
-  "latest": "3.3.0",
+  "latest": "3.3.1",
   "releases": [
+    {
+      "version": "3.3.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "WALKn now runs at a steady 60 fps, using less power with fewer stutters.",
+            "When you open the app, Home plays what changed while it was closed: your steps roll on, then the goal, event, repair and level-up moments, one after another.",
+            "Leaders podium shoes and your own player card open at once.",
+            "The lace and charm menus open smoother, and shoe pictures stay ready as you move between screens."
+          ],
+          "ko": [
+            "WALKn이 이제 안정적인 60fps로 실행되어 전력을 덜 쓰고 끊김이 줄었습니다.",
+            "앱을 열면 닫혀 있는 동안 바뀐 내용이 홈에서 재생됩니다: 걸음 수가 이어서 오르고, 목표, 이벤트, 수리, 레벨 업 순간이 차례로 이어집니다.",
+            "리더 시상대의 신발과 내 플레이어 카드가 바로 열립니다.",
+            "끈과 참 메뉴가 더 부드럽게 열리고, 화면을 오가도 신발 그림이 준비된 상태로 유지됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The event's +steps tag no longer covers your shoe's LEVEL badge.",
+            "The Christmas event counts all your steps: they are shared each time you open or leave the app."
+          ],
+          "ko": [
+            "이벤트의 +걸음 태그가 더 이상 신발의 LEVEL 배지를 가리지 않습니다.",
+            "크리스마스 이벤트가 모든 걸음을 집계합니다: 앱을 열거나 나갈 때마다 걸음이 공유됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.0",
       "sections": [

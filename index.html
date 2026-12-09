@@ -2404,6 +2404,15 @@
     .xm-cap em { font: 700 10.5px/1 var(--editorial); letter-spacing: .14em; text-transform: uppercase; font-style: normal; color: #ffd700; }
     .xm-cap b { font: 600 17px/1.15 var(--editorial); color: var(--ed-ink); }
     .xm-cap span { font: 500 12.5px/1.4 var(--editorial); color: var(--ed-mute); }
+
+    .wc[hidden] { display: none !important; }
+    .wc-bar { position: relative; display: block; height: 6px; border-radius: 3px; background: rgba(255,255,255,.1); overflow: hidden; }
+    .wc-bar i { position: absolute; inset: 0 auto 0 0; width: 0; border-radius: 3px; background: linear-gradient(90deg, #c99a1e, #ffd700); transition: width .8s cubic-bezier(.2,.8,.2,1); }
+    .wc-num { font-variant-numeric: tabular-nums; color: var(--ed-ink); font-weight: 700; }
+
+    .xm-cap .wc { display: flex; flex-direction: column; gap: 5px; margin-top: 5px; }
+    .xm-cap .wc-meta { font: 500 12px/1.2 var(--editorial); color: var(--ed-mute); }
+    .xm-cap .wc-meta b { font: inherit; color: #ffd700; font-weight: 700; }
     @media (max-width: 760px) {
       #shoe .wrap, #collect .wrap { padding-right: 36px; }
       #shoe .feature, #collect .feature { grid-template-columns: 1fr; gap: 16px; }
@@ -2513,7 +2522,7 @@
             </div>
             <button class="xmas" type="button" data-s data-until="2026-12-24T07:00:00Z" aria-label="Play the Christmas World Walk video">
               <span class="xm-vid"><video muted loop playsinline preload="metadata" poster="img/xmas_promo.webp"><source src="img/xmas_promo.mp4" type="video/mp4" /></video></span>
-              <span class="xm-cap"><em>Live now</em><b>Christmas World Walk</b><span>Every step joins one world total. Five gifts for every walker, until Dec 24.</span></span>
+              <span class="xm-cap"><em>Live now</em><b>Christmas World Walk</b><span>Every step joins one world total. Five gifts for every walker, until Dec 24.</span><span class="wc" hidden><span class="wc-bar"><i></i></span><span class="wc-meta"><span class="wc-num">&nbsp;</span> world steps · <b class="wc-next"></b></span></span></span>
             </button>
           </div>
         </div>
@@ -4099,6 +4108,32 @@
       var v = b.querySelector('video');
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { v.autoplay = true; v.play().catch(function () {}); }
       b.addEventListener('click', function () { v.play().catch(function () {}); (v.requestFullscreen || v.webkitEnterFullscreen || function () {}).call(v); });
+    })();
+  </script>
+
+  <script>
+    (function () {   // the world counter (task 12-08c p16): the Apps Script feed on the oi account, 15 s cache; hidden on any failure and after the event
+      var w = document.querySelector('.wc'); if (!w) return;
+      var URL = 'https://script.google.com/macros/s/AKfycbzP0WPcF5FCmjYlKi3AdOqAmvi-Y2RHizUX8wLRPCm0nsWmTG03BzhxyQ6RjVt3DrM3Wg/exec', ENDS = Date.parse('2026-12-24T07:00:00Z'), GIFTS = ['the badge', 'the border', 'the lace', 'the charm', 'the shoe'];
+      if (Date.now() >= ENDS) return;
+      function fmt(n) { return n.toLocaleString('en-US'); }
+      function draw(d) {
+        if (!d || typeof d.total !== 'number' || d.over) { w.hidden = true; return; }
+        var m = d.milestones, t = d.total, i = 0; while (i < m.length && t >= m[i]) i++;
+        w.querySelectorAll('.wc-num').forEach(function (e) { e.textContent = fmt(t); });
+        var next = w.querySelector('.wc-next');
+        if (next) next.textContent = i >= m.length ? 'all 5 gifts open' : 'gift ' + (i + 1) + ' at ' + fmt(m[i]);
+        var bars = w.querySelectorAll('.wc-bar i');
+        if (bars.length === 1) { var lo = i ? m[i - 1] : 0, hi = m[Math.min(i, m.length - 1)]; bars[0].style.width = (i >= m.length ? 100 : 100 * (t - lo) / (hi - lo)) + '%'; }
+        else bars.forEach(function (b, k) { var lo = k ? m[k - 1] : 0; b.style.width = Math.max(0, Math.min(1, (t - lo) / (m[k] - lo))) * 100 + '%'; b.closest('li').classList.toggle('on', t >= m[k]); });
+        w.hidden = false;
+      }
+      function load() {
+        if (document.hidden || Date.now() >= ENDS) return;
+        fetch(URL).then(function (r) { return r.json(); }).then(draw).catch(function () {});
+      }
+      load(); setInterval(load, 15000);
+      document.addEventListener('visibilitychange', load);
     })();
   </script>
 </body>

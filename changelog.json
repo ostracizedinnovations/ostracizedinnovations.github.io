@@ -1,6 +1,33 @@
 {
-  "latest": "3.3.2",
+  "latest": "3.3.3",
   "releases": [
+    {
+      "version": "3.3.3",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Founder and event shoes now tier up all the way to Legendary, then keep climbing with Mastery, even when one is the shoe you started with.",
+            "A shoe wearing the Founder or an event look now shows as a Special Event Shoe instead of your starter shoe."
+          ],
+          "ko": [
+            "파운더 신발과 이벤트 신발을 이제 레전더리까지 티어 업하고, 그 뒤에도 마스터리로 계속 성장시킬 수 있습니다. 처음 받은 신발이어도 마찬가지입니다.",
+            "파운더나 이벤트 모습을 한 신발은 이제 시작 신발이 아닌 스페셜 이벤트 신발로 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "A Founder shoe at level 10 showed TIER UP but refused it. It now tiers up.",
+            "Fixed a crash when leaving a screen while a shoe picture was still loading, seen mostly on older Samsung phones."
+          ],
+          "ko": [
+            "레벨 10 파운더 신발에 티어 업이 표시되지만 진행되지 않던 문제가 수정되어 이제 티어 업됩니다.",
+            "신발 그림을 불러오는 중에 화면을 떠나면 앱이 종료되던 문제를 수정했습니다. 주로 오래된 삼성 휴대폰에서 발생했습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.2",
       "sections": [

@@ -178,6 +178,13 @@
       -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,.25) 30%, rgba(0,0,0,0) 62%);
               mask-image: linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,.25) 30%, rgba(0,0,0,0) 62%); }
     .hero-shoe .wet img { width: 100%; transform: scaleY(-1); opacity: .5; filter: url(#wet-reflect); }
+    /* the live loop (WALKN task 12-08c p15/p23, player-approved 2026-12-09): one transparent WebM of the app's own renders
+       (footprints, the level cog 9 -> 10, a Rare crate's real open), laid out in shoe widths S: a 2.4S x 1.43S box from
+       x -0.8S, its top 0.95S above the soles. Under the shoe render, which stays untouched; it begins and ends empty, so
+       the still shoe is the poster, and Safari (no VP9 alpha) and reduced motion simply never start it */
+    .hero-shoe .loop { position: absolute; left: -80%; top: 100%; width: 240%; aspect-ratio: 1440 / 858; transform: translateY(-66.43%);
+      pointer-events: none; opacity: 0; transition: opacity .4s ease; }
+    .hero-shoe .loop.on { opacity: 1; }
 
     /* ---- the sections: one fills the screen at a time ---- */
     .stage { position: fixed; inset: 0; z-index: 1; }
@@ -2454,6 +2461,7 @@
           <div class="contact"></div>
           <div class="wet"><img src="img/shoe_hero.webp" alt="" /></div>
           <div class="ao"></div>
+          <video class="loop" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
           <img class="body" src="img/shoe_hero.webp" alt="" width="845" height="432" />
         </div>
       </div>
@@ -3797,6 +3805,24 @@
       var goInner = go;
       go = function (i, instant) { var before = cur; goInner(i, instant); if (cur !== before) keyArrive(slides[cur]); };
       setTimeout(function () { body.classList.remove('intro'); }, 1800);
+      // the hero loop: after the intro, only where transparent VP9 plays (not Safari) and motion is welcome; paused off the hero
+      (function () {
+        var v = document.querySelector('.hero-shoe .loop');
+        if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var ua = navigator.userAgent;
+        if (/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(ua) || !v.canPlayType('video/webm; codecs="vp9"')) return;
+        function sync() {
+          if (document.hidden || body.getAttribute('data-slide') !== '0') v.pause();
+          else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        }
+        setTimeout(function () {
+          v.src = 'img/hero_loop.webm';
+          v.addEventListener('playing', function () { v.classList.add('on'); }, { once: true });
+          sync();
+          document.addEventListener('visibilitychange', sync);
+          new MutationObserver(sync).observe(body, { attributes: true, attributeFilter: ['data-slide'] });
+        }, 1900);
+      })();
       // ---- 17 · the menu: open, close, and every item closing it on its way
       var mBtn = document.querySelector('.menu-btn'), menu = document.getElementById('site-menu'), mScrim = document.querySelector('.menu-scrim');
       function setMenu(open) {

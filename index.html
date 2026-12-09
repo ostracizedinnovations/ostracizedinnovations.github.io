@@ -447,7 +447,7 @@
     .how-path .glyph { display: block; width: 24px; height: 24px; background: currentColor;
       -webkit-mask: var(--g) center / contain no-repeat; mask: var(--g) center / contain no-repeat; }
     .g-route { --g: url(img/icon_route.svg); }
-    .g-cut { --g: url(img/icon_scissors.svg); }
+    .g-cut { --g: url(img/wt_shoe.png); }
     /* each mark plays when the walker reaches its stage (the columns start at 0, ~36 % and ~71 % of the path) */
     .g-route { clip-path: inset(0 100% 0 0); }
     .slide.active .g-route { clip-path: inset(0 0 0 0); transition: clip-path .8s cubic-bezier(.4,0,.2,1) calc(var(--walk-at) + .1s); }
@@ -621,95 +621,6 @@
       78%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(3.2); } }
     @keyframes tap-word { 0%, 26% { color: var(--ed-mute); } 36% { color: var(--ed-ink); } 70%, 100% { color: var(--ed-mute); } }
     @media (prefers-reduced-motion: reduce) { .tiers img { opacity: 1; transform: none; animation: none !important; } }
-
-    /* 6 · the Tailor (editorial): ONE shoe - the hero's own - built in front of you, in the app's own renders (the
-       real ShoePaperDoll, 333 dp at 3x: blank Chalk, then the Ruby panels, then the Gunmetal sole = the hero, then the
-       brass Nautical Star socketed; img/shoe_step_*.webp + shoe_hero + shoe_tailor). A rail names the app's own steps
-       (Base / Look / Charm), and a hairline label names each zone as it changes. The build is the frame's ONE ambient
-       loop (10 s, only while the frame is showing); reduced motion shows the finished shoe. No phone: its screenshot
-       showed a different shoe (the player: "why is there two shoes here?"). The copy keeps the right column. */
-    #tailor .wrap { padding-right: max(24px, 170px - max(0px, (100vw - var(--max)) / 2)); }
-    #tailor .feature { grid-template-columns: minmax(0, 1fr) minmax(0, min(520px, 40vw)); gap: clamp(40px, 5vw, 84px); }
-    #tailor .feature .copy { order: 2; }
-    #tailor h2 { font-family: var(--editorial); font-weight: 600; font-size: clamp(38px, min(4.6vw, 7.5vh), 62px); line-height: 1;
-      letter-spacing: -.032em; color: var(--ed-ink); margin: 0 0 clamp(14px, 2.4vh, 22px); }
-    #tailor h2 em { font-style: normal; color: var(--crimson); }
-    #tailor .copy > p { font-family: var(--editorial); font-weight: 500; font-size: clamp(16px, 2.05vh, 19px); line-height: 1.55;
-      letter-spacing: -.005em; color: var(--ed-mute); max-width: 42ch; margin: 0; }
-    .tailor-facts { list-style: none; margin: clamp(26px, 4.4vh, 44px) 0 0; padding: 0; }
-    .tailor-facts li { border-top: 1px solid rgba(235,232,225,.16); padding: 16px 0 15px; }
-    .tailor-facts li:last-child { border-bottom: 1px solid rgba(235,232,225,.16); }
-    .tailor-facts b { display: block; font: 600 clamp(16px, 2.05vh, 19px)/1.2 var(--editorial); letter-spacing: -.012em; color: var(--ed-ink); }
-    .tailor-facts span { display: block; margin-top: 6px; font: 500 14px/1.5 var(--editorial); color: var(--ed-mute); max-width: 48ch; }
-    /* the build stage */
-    .build { --loop: 10s; position: relative; width: 100%; max-width: 760px; justify-self: center; }
-    .build-rail { display: flex; gap: 28px; margin: 0 0 clamp(18px, 3vh, 30px); list-style: none; padding: 0; }
-    .build-rail li { position: relative; padding-top: 12px; font: 500 12.5px/1 var(--editorial); letter-spacing: .12em;
-      text-transform: uppercase; color: var(--ed-mute); }
-    .build-rail li::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 1px; background: rgba(235,232,225,.16); }
-    .build-rail li::after { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 1px; background: var(--ed-ink);
-      transform-origin: 0 50%; transform: scaleX(0); }
-    .build-rail li b { font-weight: 500; color: var(--ed-mute); margin-right: 8px; font-variant-numeric: tabular-nums; }
-    .build-shoe { position: relative; aspect-ratio: 845 / 432; container-type: size; }
-    .build-shoe img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
-    .build-shoe .st-panels, .build-shoe .st-sole, .build-shoe .st-charm { opacity: 0; }
-    .build-shoe::after { content: ""; position: absolute; left: 10%; right: 6%; bottom: -1%; height: 7%; border-radius: 50%; z-index: -1;
-      background: radial-gradient(closest-side, rgba(0,0,0,.55), rgba(0,0,0,0)); }
-    /* a zone's name, off the silhouette: a dot at the zone, a hairline leader up (or down) to the name clear of the shoe */
-    .zone { position: absolute; display: flex; flex-direction: column; align-items: flex-start; opacity: 0; white-space: nowrap;
-      font: 500 12.5px/1 var(--editorial); letter-spacing: .06em; color: var(--ed-ink); transform: translateX(-2.5px); }
-    .zone i { display: block; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 1.5px rgba(8,10,14,.6); flex: none; }
-    .zone::before { content: ""; order: 1; width: 1.5px; height: var(--lead); margin-left: 2.75px; background: var(--gold); box-shadow: 0 0 0 .5px rgba(8,10,14,.5); }
-    .zone > span { order: 2; margin: 7px 0; } .zone > span em { font-style: normal; color: var(--ed-mute); margin-left: 6px; }
-    .zone.up { flex-direction: column-reverse; }   /* the dot sits at the zone; the name rises above the shoe */
-    /* each dot sits at its zone's DEEPEST point, measured from the renders (the pixels that change between two steps ARE
-       the zone; the anchor is that zone's distance-transform maximum): panel 31.6 / 51.9 %, sole 62.7 / 92.6 %, charm
-       43.7 / 60.9 % (the star's centre). img/zone_*.png is a 3 px ring in the app's gold (with a dark keyline outside) around each zone, cut from the same masks. */
-    .zone.z-panels { left: 31.6%; bottom: 48.1%; --lead: 42cqh; align-items: flex-end; transform: translateX(calc(-100% + 2.5px)); }
-    .zone.z-panels::before { margin: 0 2.75px 0 0; }   /* the name reads leftward from the dot, over the open space above the heel */
-    .zone.z-sole { left: 62.7%; top: 92.6%; --lead: 6cqh; }
-    .zone.z-charm { left: 43.7%; top: 60.9%; --lead: 43cqh; }
-    .build-shoe .ring { opacity: 0; }
-    @media (prefers-reduced-motion: no-preference) {
-      .slide.active .build-shoe .st-panels { animation: b-panels var(--loop) linear infinite; }
-      .slide.active .build-shoe .st-sole { animation: b-sole var(--loop) linear infinite; }
-      .slide.active .build-shoe .st-charm { animation: b-charm var(--loop) linear infinite; }
-      .slide.active .zone.z-panels { animation: z-panels var(--loop) linear infinite; }
-      .slide.active .zone.z-sole { animation: z-sole var(--loop) linear infinite; }
-      .slide.active .zone.z-charm { animation: z-charm var(--loop) linear infinite; }
-      .slide.active .build-shoe .r-panels { animation: z-panels var(--loop) linear infinite; }
-      .slide.active .build-shoe .r-sole { animation: z-sole var(--loop) linear infinite; }
-      .slide.active .build-shoe .r-charm { animation: z-charm var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(1)::after { animation: r-1 var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(2)::after { animation: r-2 var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(3)::after { animation: r-3 var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(1) { animation: t-1 var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(2) { animation: t-2 var(--loop) linear infinite; }
-      .slide.active .build-rail li:nth-child(3) { animation: t-3 var(--loop) linear infinite; }
-    }
-    /* the loop: base 0-18 % / the panels colour in 18-24 / the sole 40-46 / the charm drops in 60-66 / hold / all back to
-       the base 90-97 %. Every layer is transparent at both ends, so the loop's seam is the blank shoe. */
-    @keyframes b-panels { 0%, 18% { opacity: 0; } 24%, 90% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes b-sole { 0%, 40% { opacity: 0; } 46%, 90% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes b-charm { 0%, 60% { opacity: 0; transform: translateY(-3%); } 64% { opacity: 1; transform: translateY(.4%); }
-      67%, 90% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
-    @keyframes z-panels { 0%, 20% { opacity: 0; } 24%, 38% { opacity: 1; } 42%, 100% { opacity: 0; } }
-    @keyframes z-sole { 0%, 42% { opacity: 0; } 46%, 58% { opacity: 1; } 62%, 100% { opacity: 0; } }
-    @keyframes z-charm { 0%, 62% { opacity: 0; } 66%, 86% { opacity: 1; } 90%, 100% { opacity: 0; } }
-    @keyframes r-1 { 0% { transform: scaleX(0); } 16%, 90% { transform: scaleX(1); } 97%, 100% { transform: scaleX(0); } }
-    @keyframes r-2 { 0%, 18% { transform: scaleX(0); } 56%, 90% { transform: scaleX(1); } 97%, 100% { transform: scaleX(0); } }
-    @keyframes r-3 { 0%, 58% { transform: scaleX(0); } 66%, 90% { transform: scaleX(1); } 97%, 100% { transform: scaleX(0); } }
-    @keyframes t-1 { 0%, 18% { color: var(--ed-ink); } 20%, 100% { color: var(--ed-mute); } }
-    @keyframes t-2 { 0%, 18% { color: var(--ed-mute); } 20%, 58% { color: var(--ed-ink); } 60%, 100% { color: var(--ed-mute); } }
-    @keyframes t-3 { 0%, 58% { color: var(--ed-mute); } 60%, 90% { color: var(--ed-ink); } 97%, 100% { color: var(--ed-mute); } }
-    @media (min-width: 761px) and (max-aspect-ratio: 4/5) {   /* an upright tablet: stacked, the build under the copy */
-      #tailor .feature { grid-template-columns: 1fr; gap: 28px; }
-      #tailor .feature .copy { order: 0; max-width: 600px; }
-      .build { max-width: 620px; justify-self: start; } }
-    @media (prefers-reduced-motion: reduce) {
-      .build-shoe .st-panels, .build-shoe .st-sole, .build-shoe .st-charm { opacity: 1; }
-      .build-rail li::after { transform: none; } .build-rail li:nth-child(3) { color: var(--ed-ink); }
-    }
 
     /* 7 · leaderboards (editorial): no placard, bullets, glow or heavy shadow; ink and mute, the brand crimson on "walkers."
        only. The image is the app's OWN podium (assets/leaders: one generated object cut into three blocks, and their
@@ -2330,7 +2241,6 @@
       .prizes .ik { height: 13px; } .prizes .if { width: 11px; height: 11px; }
       .prize-note { font-size: 11.5px; margin-top: 6px; }
       .board-facts { display: none; }
-      #tailor .wrap { padding-right: 36px; }
       .finale { width: 100%; aspect-ratio: 1.6; }
       .finale .end-shoe { width: 58%; }
       .finale .end-shoe { width: 58%; bottom: 14%; }
@@ -2363,15 +2273,6 @@
       .goal-facts li:not(:first-child) { display: none; }
       .goal-facts li:first-child { border-bottom: 1px solid rgba(235,232,225,.16); }
       .goal-facts span { font-size: 13px; }
-      #tailor .feature { grid-template-columns: 1fr; gap: 18px; }
-      #tailor .feature .copy { order: 0; max-width: none; }
-      .build-rail { margin-bottom: 10px; gap: 18px; }
-      .zone { display: none; }
-      .tailor-facts { margin-top: 16px; }
-      .tailor-facts li { padding: 10px 0; }
-      .tailor-facts li:not(:first-child) { display: none; }
-      .tailor-facts li:first-child { border-bottom: 1px solid rgba(235,232,225,.16); }
-      .tailor-facts span { font-size: 13px; }
       .crate-facts li { padding: 10px 0; }
       .crate-facts li:not(:first-child) { display: none; }
       .crate-facts li:first-child { border-bottom: 1px solid rgba(235,232,225,.16); }
@@ -2474,6 +2375,50 @@
        paused, they cost nothing. The leaving frame keeps playing through its exit. Rule: walkn-ads-consent-analytics. */
     .slide:not(.active):not(.leaving) *, .slide:not(.active):not(.leaving) *::before, .slide:not(.active):not(.leaving) *::after { animation-play-state: paused !important; }
   </style>
+  <style>
+    /* 3.x (task 12-08c p9): the shoe + collection sections and the gallery reuse the approved store panels */
+    #shoe h2, #collect h2, #shoe .copy > p, #collect .copy > p { font-family: var(--editorial); }
+    #shoe h2, #collect h2 { font-weight: 600; letter-spacing: -.02em; line-height: 1; }
+    #shoe h2 em, #collect h2 em { font-style: normal; color: var(--crimson); }
+    #shoe .wrap, #collect .wrap { padding-right: max(24px, 170px - max(0px, (100vw - var(--max)) / 2)); }
+    .gear-facts { list-style: none; margin: clamp(22px, 3.6vh, 38px) 0 0; padding: 0; }
+    .gear-facts li { border-top: 1px solid rgba(235,232,225,.16); padding: 14px 0 13px; }
+    .gear-facts li:last-child { border-bottom: 1px solid rgba(235,232,225,.16); }
+    .gear-facts b { display: block; font: 600 clamp(16px, 2.05vh, 19px)/1.2 var(--editorial); letter-spacing: -.012em; color: var(--ed-ink); }
+    .gear-facts span { display: block; margin-top: 6px; font: 500 14px/1.5 var(--editorial); color: var(--ed-mute); max-width: 48ch; }
+    .shot { width: min(460px, 36vw, 62vh); }
+    .shot img { display: block; width: 100%; height: auto; border-radius: 22px;
+      -webkit-mask-image: radial-gradient(120% 100% at 50% 45%, #000 62%, transparent 100%); mask-image: radial-gradient(120% 100% at 50% 45%, #000 62%, transparent 100%); }
+    .panels { list-style: none; margin: clamp(18px, 3vh, 30px) auto 0; padding: 0; display: grid; grid-template-columns: repeat(4, min(14vw, 19vh)); justify-content: center; gap: clamp(10px, 1.6vh, 18px) clamp(12px, 1.6vw, 22px); }
+    .panels img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+    .gal .head { max-width: 760px; }
+    .gal .head h2 { font-family: var(--editorial); font-weight: 600; letter-spacing: -.02em; line-height: 1; font-size: clamp(38px, min(4.6vw, 7.5vh), 62px); }
+    .gal .head p { font-family: var(--editorial); font-weight: 500; }
+    .xmas { display: flex; align-items: center; gap: 16px; margin-top: clamp(20px, 3.4vh, 32px); padding: 8px 18px 8px 8px; max-width: 520px;
+      border: 1px solid rgba(255,215,0,.35); border-radius: 16px; background: rgba(12,12,14,.62); color: inherit; text-align: left; cursor: pointer;
+      font: inherit; box-shadow: 0 12px 34px rgba(0,0,0,.4); }
+    .xmas:hover { border-color: rgba(255,215,0,.7); }
+    .xm-vid { flex: 0 0 auto; width: 176px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #0b1a2e; }
+    .xm-vid video { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .xm-cap { display: flex; flex-direction: column; gap: 3px; }
+    .xm-cap em { font: 700 10.5px/1 var(--editorial); letter-spacing: .14em; text-transform: uppercase; font-style: normal; color: #ffd700; }
+    .xm-cap b { font: 600 17px/1.15 var(--editorial); color: var(--ed-ink); }
+    .xm-cap span { font: 500 12.5px/1.4 var(--editorial); color: var(--ed-mute); }
+    @media (max-width: 760px) {
+      #shoe .wrap, #collect .wrap { padding-right: 36px; }
+      #shoe .feature, #collect .feature { grid-template-columns: 1fr; gap: 16px; }
+      #shoe .feature .copy { order: 0; }
+      .shot { width: min(300px, 70vw, 34vh); margin: 0 auto; }
+      .gear-facts li { padding: 9px 0; }
+      .gear-facts li:nth-child(n+3) { display: none; }
+      .gear-facts span { font-size: 13px; }
+      .panels { display: flex; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-left: -24px; margin-right: -24px; padding-left: 24px; }
+      .panels li { flex: 0 0 auto; width: min(46vw, 31vh); scroll-snap-align: start; }
+      .xmas { gap: 12px; padding: 6px 12px 6px 6px; }
+      .xm-vid { width: 120px; }
+      .xm-cap b { font-size: 15px; } .xm-cap span { font-size: 11.5px; }
+    }
+  </style>
 </head>
 <body class="intro" data-slide="0">
 
@@ -2560,12 +2505,16 @@
       <div class="slide-inner">
         <div class="wrap fit">
           <div class="hero-copy">
-            <h1 data-s>Your steps build a <em>shoe.</em></h1>
-            <p class="lede" data-s>WALKn is a free step counter with a game on top. Every verified step goes into your in-game gear — a virtual shoe that levels up, earns stats, wears down, and slowly becomes unmistakably yours.</p>
+            <h1 data-s>Your steps grow a <em>shoe.</em></h1>
+            <p class="lede" data-s>WALKn is a free step counter with a game on top. Every verified step goes into one in-game shoe that levels up, tiers up from Common to Legendary, wears down, and slowly becomes unmistakably yours.</p>
             <div class="cta" data-s>
               <a class="gp" href="https://play.google.com/store/apps/details?id=com.walkn.app.walkn"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="564" height="168" /></a>
               <span class="cta-note">Android 10+<span class="sep"></span>Wear OS tiles included</span>
             </div>
+            <button class="xmas" type="button" data-s data-until="2026-12-24T07:00:00Z" aria-label="Play the Christmas World Walk video">
+              <span class="xm-vid"><video muted loop playsinline preload="metadata" poster="img/xmas_promo.webp"><source src="img/xmas_promo.mp4" type="video/mp4" /></video></span>
+              <span class="xm-cap"><em>Live now</em><b>Christmas World Walk</b><span>Every step joins one world total. Five gifts for every walker, until Dec 24.</span></span>
+            </button>
           </div>
         </div>
         <div class="proof" data-s>
@@ -2581,7 +2530,7 @@
               </div>
               <div>
                 <span class="mark mk-chips" aria-hidden="true"><i></i><i></i><i></i></span>
-                <dt>128 colors</dt><dd>Per item, plus suede, chrome and holographic.</dd>
+                <dt>No duplicates</dt><dd>A crate never hands you something you already own.</dd>
               </div>
             </dl>
           </div>
@@ -2593,8 +2542,8 @@
     <section class="slide" id="how" data-label="How it works" data-tint="rgba(255,30,39,.10)">
       <div class="slide-inner"><div class="wrap fit">
         <div class="how-head">
-          <h2 data-s>Walk. Earn. <em>Build.</em></h2>
-          <p data-s>Walk the way you already do. WALKn keeps score, and turns the score into gear you build.</p>
+          <h2 data-s>Walk. Earn. <em>Grow.</em></h2>
+          <p data-s>Walk the way you already do. WALKn keeps score, and turns the score into a shoe that grows.</p>
         </div>
         <ol class="how-path">
           <span class="hp-walker" aria-hidden="true"></span>
@@ -2608,15 +2557,15 @@
             <span class="hp-num">02</span>
             <span class="hp-mark" aria-hidden="true"><i class="fp"></i></span>
             <h3>Earn</h3>
-            <p>Foot Prints for every verified step, spent on crafting, repairs and level-ups. Your first crate is guaranteed within 1,000 steps, and its first unlock is on us.</p>
+            <p>Foot Prints for every verified step, spent on level-ups, repairs, restyles and unlocks. Your first crate drops within your first 1,000 steps.</p>
             <a class="hp-link" href="#features">See the crates <span aria-hidden="true">&rarr;</span></a>
           </li>
           <li class="hp-build" data-s>
             <span class="hp-num">03</span>
             <span class="hp-mark" aria-hidden="true"><i class="glyph g-cut"></i></span>
-            <h3>Build</h3>
-            <p>Craft shoes, laces and charms in the Tailor, then level your shoe up and make it yours.</p>
-            <a class="hp-link" href="#tailor">See the Tailor <span aria-hidden="true">&rarr;</span></a>
+            <h3>Grow</h3>
+            <p>Level your shoe up, tier it up, and fit the laces and charms your crates drop.</p>
+            <a class="hp-link" href="#shoe">See your shoe <span aria-hidden="true">&rarr;</span></a>
           </li>
         </ol>
       </div></div>
@@ -2631,10 +2580,10 @@
           <ul class="crate-facts" data-s>
             <li>
               <div class="tiers" aria-hidden="true"><img src="img/crate_common.webp" alt="" width="240" height="215" /><img src="img/crate_uncommon.webp" alt="" width="240" height="215" /><img src="img/crate_rare.webp" alt="" width="240" height="215" /><img src="img/crate_legendary.webp" alt="" width="240" height="215" /></div>
-              <b>Luck sets the tier</b><span>The more Luck on your shoe and its charm, the better the crate, from Common to Legendary.</span>
+              <b>Common to Legendary</b><span>Every crate has a tier, and the rarer the crate, the better what is inside.</span>
             </li>
-            <li><b>What&rsquo;s inside</b><span>Blueprints, Rarity Gems, Keys, Redesign Kits and repair kits.</span></li>
-            <li><b>Walk Boost</b><span>Watch an ad and crates and Foot Prints come faster for your next 3,000 steps.</span></li>
+            <li><b>What&rsquo;s inside</b><span>Laces, charms, charm effects, shoe models, looks, Crate Keys and Rarity Gems. Nothing duplicates.</span></li>
+            <li><b>Walk Boost</b><span>Watch an ad and earn faster for your next few thousand steps.</span></li>
           </ul>
         </div>
         <div class="crate-wrap" data-s>
@@ -2653,33 +2602,34 @@
       </div></div>
     </section>
 
-    <!-- 6 · THE TAILOR -->
-    <section class="slide" id="tailor" data-label="The Tailor" data-tint="rgba(255,215,0,.12)">
+    <!-- 6 · ONE SHOE (3.x: the store panels, task 12-08c) -->
+    <section class="slide" id="shoe" data-label="Your shoe" data-tint="rgba(47,191,110,.12)">
       <div class="slide-inner"><div class="wrap fit feature flip">
         <div class="copy">
-          <h2 data-s>Craft the gear you <em>want.</em></h2>
-          <p data-s>Build shoes, laces and charms from the blueprints your crates drop. Pick the look and the stat that rolls high, then tier them up.</p>
-          <ul class="tailor-facts" data-s>
-            <li><b>Four zones, four colors</b><span>Upper, panel, mudguard and sole each take a color of their own.</span></li>
-            <li><b>Socket a charm</b><span>Charms and laces carry their own stats, so build the shoe around how you walk.</span></li>
-            <li><b>Tier it up</b><span>Rarity Gems take a top-level shoe, or any lace or charm, up a tier. A tier up can miss, but you never lose the item.</span></li>
+          <h2 data-s>One shoe that grows <em>with you.</em></h2>
+          <p data-s>Everyone starts in the same plain pair. Every verified step goes into it, and what it becomes is down to how far you walk.</p>
+          <ul class="gear-facts" data-s>
+            <li><b>Level up, tier up</b><span>Level it as you walk and tier it up from Common to Legendary. Past level 40, every Mastery level adds Foot Prints and crate chance.</span></li>
+            <li><b>Laces and charms set your build</b><span>8 lace effects and 16 charm effects to find, from slower wear to bigger crate odds. One lace from day one, a charm from level 10.</span></li>
+            <li><b>Keep it repaired</b><span>Real distance wears it down. Keep it repaired, or your earnings fall.</span></li>
           </ul>
         </div>
-        <div class="build" data-s>
-          <ol class="build-rail" aria-hidden="true"><li><b>01</b>Base</li><li><b>02</b>Look</li><li><b>03</b>Charm</li></ol>
-          <div class="build-shoe" role="img" aria-label="A shoe built in the Tailor: a blank base, then Ruby panels and a Gunmetal sole, then a brass Nautical Star charm socketed">
-            <img class="st-blank" src="img/shoe_step_blank.webp" alt="" width="845" height="432" />
-            <img class="st-panels" src="img/shoe_step_panels.webp" alt="" width="845" height="432" />
-            <img class="st-sole" src="img/shoe_hero.webp" alt="" width="845" height="432" />
-            <img class="st-charm" src="img/shoe_tailor.webp" alt="" width="845" height="432" />
-            <img class="ring r-panels" src="img/zone_panels.png" alt="" width="845" height="432" />
-            <img class="ring r-sole" src="img/zone_sole.png" alt="" width="845" height="432" />
-            <img class="ring r-charm" src="img/zone_charm.png" alt="" width="845" height="432" />
-            <span class="zone up z-panels" aria-hidden="true"><i></i><span>Panel<em>Ruby</em></span></span>
-            <span class="zone z-sole" aria-hidden="true"><i></i><span>Sole<em>Gunmetal</em></span></span>
-            <span class="zone z-charm" aria-hidden="true"><i></i><span>Charm<em>Nautical Star</em></span></span>
-          </div>
+        <div class="shot" data-s><img src="img/shot_shoe.webp" alt="WALKn's Home screen: the shoe, its level and today's steps" width="720" height="740" /></div>
+      </div></div>
+    </section>
+
+    <!-- 6b · COLLECT EVERYTHING -->
+    <section class="slide" id="collect" data-label="Collection" data-tint="rgba(255,215,0,.12)">
+      <div class="slide-inner"><div class="wrap fit feature">
+        <div class="copy">
+          <h2 data-s>Collect <em>everything.</em></h2>
+          <p data-s>Shoe models, charm figures, colors, prints and finishes are looks you collect, and the collection book shows what is still out there.</p>
+          <ul class="gear-facts" data-s>
+            <li><b>No duplicates</b><span>A crate never hands you something you already own.</span></li>
+            <li><b>Wear what you find</b><span>Swap models and figures freely; restyle colors, prints and finishes for Foot Prints.</span></li>
+          </ul>
         </div>
+        <div class="shot" data-s><img src="img/shot_collect.webp" alt="The Gear Collection: 69% found, the color grid" width="720" height="740" /></div>
       </div></div>
     </section>
 
@@ -2693,12 +2643,12 @@
             <table class="prizes">
               <thead><tr><th><span class="sr">Board</span></th><th class="m1">1st</th><th class="m2">2nd</th><th class="m3">3rd</th><th>Runner-ups</th></tr></thead>
               <tbody>
-              <tr><th scope="row">Daily</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span></td><td><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td></tr>
-              <tr><th scope="row">Weekly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td></tr>
-              <tr><th scope="row">Monthly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />600</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />300</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />150</span></td></tr>
+              <tr><th scope="row">Daily</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td><td><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />25</span></td></tr>
+              <tr><th scope="row">Weekly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />300</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td></tr>
+              <tr><th scope="row">Monthly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />600</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />500</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td></tr>
               </tbody>
             </table>
-            <p class="prize-note">Keys match your shoe's rarity, and 1st also wins a blueprint: Uncommon weekly, Rare monthly. Runner-ups are the next 5 places, rising to 197 as more walkers qualify.</p>
+            <p class="prize-note">Keys and gems match your shoe's rarity: weekly 1st also wins a Rarity Gem, monthly 1st a rarer one. Runner-ups are the next 5 places, rising to 197 as more walkers qualify.</p>
           </div>
           <ul class="board-facts" data-s>
             <li><b>Walk to qualify</b><span>5,000 confirmed steps in a day, 25,000 in a week or 125,000 in a month, on a Google-linked account.</span></li>
@@ -2824,6 +2774,26 @@
       </div></div>
     </section>
 
+    <!-- THE APP: the 8 approved store panels (task 12-08c p21) -->
+    <section class="slide gal" id="app" data-label="The app" data-tint="rgba(255,215,0,.10)">
+      <div class="slide-inner"><div class="wrap fit">
+        <div class="head center">
+          <h2 data-s>Straight from <em>the app.</em></h2>
+          <p data-s>Eight real screens from WALKn 3.</p>
+        </div>
+        <ul class="panels" data-s>
+            <li><img src="img/panel_01.webp" alt="Your steps grow a shoe" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_02.webp" alt="Counts every step" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_03.webp" alt="Collect everything" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_04.webp" alt="Laces and charms set your build" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_05.webp" alt="Every crate pays out" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_06.webp" alt="Climb a board of real walkers" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_07.webp" alt="Walk to real places" width="720" height="1280" loading="lazy" /></li>
+            <li><img src="img/panel_08.webp" alt="Keep your streak alive" width="720" height="1280" loading="lazy" /></li>
+        </ul>
+      </div></div>
+    </section>
+
     <!-- 12 · FINAL CTA + 13 · FOOTER -->
     <section class="slide final" id="get" data-label="Get the app" data-tint="rgba(255,30,39,.20)">
       <div class="slide-inner">
@@ -2843,12 +2813,10 @@
             <span class="loot l-gemR" style="--o: 0.34s; --f: 11.6s"><span class="bob"><img src="img/loot_gem_rare.webp" alt="" /></span></span>
             <span class="loot l-key" style="--o: 0.14s; --f: 8.8s"><span class="bob"><img src="img/loot_key.webp" alt="" /></span></span>
             <span class="loot l-fp" style="--o: 0.26s; --f: 10.2s"><span class="bob"><img src="img/foot_print.png" alt="" /></span></span>
-            <span class="loot l-bpCharm" style="--o: 0.30s; --f: 12.4s"><span class="bob"><img src="img/loot_bp_charm.webp" alt="" /></span></span>
-            <span class="loot l-bpFinish" style="--o: 0.42s; --f: 10.8s"><span class="bob"><img src="img/loot_bp_finish.webp" alt="" /></span></span>
             <i class="spark" style="--sx: -22cqw; --sy: -30cqh"></i><i class="spark" style="--sx: 18cqw; --sy: -34cqh"></i><i class="spark" style="--sx: 30cqw; --sy: -8cqh"></i><i class="spark" style="--sx: -30cqw; --sy: -6cqh"></i><i class="spark" style="--sx: -8cqw; --sy: -42cqh"></i><i class="spark" style="--sx: 26cqw; --sy: -26cqh"></i>
           </div>
           <h2 data-s aria-label="Walk. Loot. Level up."><span class="w" style="--wi: 0">Walk.</span> <span class="w" style="--wi: 1">Loot.</span> <em class="w" style="--wi: 2">Level up.</em></h2>
-          <p class="final-sub" data-s>Your first crate comes within 1,000 steps, and its unlock is on us. A short tutorial shows you the rest.</p>
+          <p class="final-sub" data-s>Your first crate drops within your first 1,000 steps. A short tutorial shows you the rest.</p>
           <div class="cta" data-s>
             <a class="gp lg" href="https://play.google.com/store/apps/details?id=com.walkn.app.walkn"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="564" height="168" /></a>
           </div>
@@ -4124,5 +4092,14 @@
     })();
   </script>
   <script src="consent.js" defer></script>
+  <script>
+    (function () {   // the holiday banner: gone after the event's end; muted autoplay unless reduced motion; a tap plays it large
+      var b = document.querySelector('.xmas'); if (!b) return;
+      if (Date.now() >= Date.parse(b.dataset.until)) { b.remove(); return; }
+      var v = b.querySelector('video');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { v.autoplay = true; v.play().catch(function () {}); }
+      b.addEventListener('click', function () { v.play().catch(function () {}); (v.requestFullscreen || v.webkitEnterFullscreen || function () {}).call(v); });
+    })();
+  </script>
 </body>
 </html>

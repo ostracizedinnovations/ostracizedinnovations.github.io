@@ -1,6 +1,35 @@
 {
-  "latest": "3.3.3",
+  "latest": "3.3.4",
   "releases": [
+    {
+      "version": "3.3.4",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "The badges on the shoe card sit higher, and their buttons and ad-skip tags are bigger and easier to tap.",
+            "A running tier up now shows its countdown and ad skips on Home. Tap it to open the job."
+          ],
+          "ko": [
+            "신발 카드의 배지가 더 높이 올라가고, 버튼과 광고 스킵 표시가 더 커져 누르기 쉬워졌습니다.",
+            "진행 중인 티어 업의 남은 시간과 광고 스킵이 홈에 표시됩니다. 누르면 작업이 열립니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Tapping TIER UP on Home started it silently, so a second tap said ALREADY TIERING UP and the gems looked lost. Now it says it started.",
+            "A Mastery 40+ level badge was cut off at the top of the shoe card.",
+            "The Tailor's TIER UP button no longer flashes ALREADY TIERING UP as it starts."
+          ],
+          "ko": [
+            "홈에서 티어 업을 누르면 아무 표시 없이 시작되어, 다시 누르면 '이미 티어 업 중'이 뜨고 젬이 사라진 것처럼 보였습니다. 이제 시작되었다고 알려 줍니다.",
+            "마스터리 40 이상 레벨 배지의 윗부분이 신발 카드에서 잘리던 문제를 수정했습니다.",
+            "테일러의 티어 업 버튼이 시작하는 동안 '이미 티어 업 중'을 잠깐 표시하지 않습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.3",
       "sections": [

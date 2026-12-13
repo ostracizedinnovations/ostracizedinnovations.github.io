@@ -1,6 +1,58 @@
 {
-  "latest": "3.3.4",
+  "latest": "3.4.0",
   "releases": [
+    {
+      "version": "3.4.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Santa's Sleigh: once all five Christmas gifts are claimed, the event window becomes a live Santa tracker over the lit village, and Home's event badge counts the presents you deliver.",
+            "The Sleigh Bell charm: +30 Foot Prints at every 2,500 steps in a day, and the bell on your shoe swings and rings when they pay.",
+            "Invites pay more: a second crate when an invited friend walks their 7th day, and every invite crate is one rarity above your shoe.",
+            "Level-up prizes: the Path Ahead shows every 5th level's prize, and a window tells you what you got when one lands."
+          ],
+          "ko": [
+            "산타의 썰매: 크리스마스 선물 다섯 개를 모두 받으면 이벤트 창이 불 켜진 마을 위의 실시간 산타 추적기가 되고, 홈의 이벤트 배지에 내가 배달한 선물 수가 표시됩니다.",
+            "썰매 방울 참: 하루 2,500걸음마다 풋프린트 +30을 받고, 지급될 때 신발의 방울이 흔들리며 울립니다.",
+            "초대 보상이 커졌습니다: 초대한 친구가 7일째 걸으면 상자를 하나 더 받고, 모든 초대 상자는 내 신발보다 한 등급 높습니다.",
+            "레벨 업 보상: 앞으로의 길에 5레벨마다의 보상이 표시되고, 보상을 받으면 창으로 무엇을 받았는지 알려 줍니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "The Christmas event runs to Christmas morning, and a day of 7,500+ steps counts as two event days.",
+            "The Founder shoe is redrawn with one clean lightning bolt and lit, rounded panels.",
+            "Restyled shoes show each color's rarity: Rare colors deepen toward the foot, Legendary colors shift hue from heel to toe.",
+            "Profile > Stats shows this week's Foot Prints spending and how much each gear effect saved you.",
+            "Restyle opens with the shoe already drawn."
+          ],
+          "ko": [
+            "크리스마스 이벤트가 크리스마스 아침까지 이어지고, 7,500걸음 이상 걸은 날은 이벤트 이틀로 계산됩니다.",
+            "파운더 신발이 깔끔한 번개 하나와 빛을 받는 둥근 패널로 새로 그려졌습니다.",
+            "스타일 변경한 신발에 색상 등급이 보입니다: 레어 색상은 발 쪽으로 짙어지고, 레전더리 색상은 뒤꿈치에서 앞코까지 색이 바뀝니다.",
+            "프로필 > 통계에 이번 주 풋프린트 지출과 장비 효과별 절약 내역이 표시됩니다.",
+            "스타일 변경이 신발이 그려진 상태로 열립니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Opening the app shows new steps and crates at once, and a walk can no longer pay the same distance twice.",
+            "Home's shoe can no longer stay missing, and another walker's card opens with their shoe drawn.",
+            "No crate ready alert for a crate you already watched unlock in the app.",
+            "Stats: today is judged against today's goal, and the calorie record lands on your best steps day."
+          ],
+          "ko": [
+            "앱을 열면 새 걸음과 상자가 바로 보이고, 한 번 걸은 거리가 두 번 지급되지 않습니다.",
+            "홈의 신발이 사라진 채로 남지 않고, 다른 사람의 카드가 신발이 그려진 상태로 열립니다.",
+            "앱에서 이미 열리는 것을 본 상자에 대해 상자 준비 알림이 오지 않습니다.",
+            "통계: 오늘은 오늘의 목표로 판단하고, 칼로리 기록은 걸음 최고 기록 날과 같은 날에 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.4",
       "sections": [

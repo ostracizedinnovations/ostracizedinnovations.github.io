@@ -1,6 +1,41 @@
 {
-  "latest": "3.4.0",
+  "latest": "3.5.0",
   "releases": [
+    {
+      "version": "3.5.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Pit Stop is now Warm Start: after a repair that restores at least 10%, your next 1,500 steps earn +25% Foot Prints, up to twice a day.",
+            "Cocoa Break works the same way at +30% Foot Prints. Laces no longer make repairs faster.",
+            "Santa's live tracker flies one trip round the world: every step the world walks moves him on toward the next city, and he reaches home by Christmas morning."
+          ],
+          "ko": [
+            "피트 스톱이 웜 스타트로 바뀌었습니다: 10% 이상 수리하면 다음 1,500걸음 동안 풋프린트 +25%를 받습니다 (하루 최대 2회).",
+            "코코아 타임도 같은 방식으로 풋프린트 +30%를 줍니다. 이제 신발끈으로 수리가 빨라지지 않습니다.",
+            "산타의 실시간 추적기가 세계를 한 바퀴 돕니다: 모두의 걸음이 산타를 다음 도시로 움직이고, 크리스마스 아침까지 집에 도착합니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Home's sleigh badge now shows everyone's presents delivered, and the count rolls up when yours lands.",
+            "The Christmas laces are a twisted candy cane on every shoe, and the Christmas shoe's own laces are candy cane too.",
+            "The event window has a MAP key that flips to Santa's live tracker, and a one-time card tells you when Santa is flying.",
+            "The event's How It Works explains Santa's deliveries: every 100 steps is one present delivered (a count, not an item in your bag), and how everyone's present grows and opens on Christmas morning.",
+            "Shoes and player cards load faster after the first launch of a new version."
+          ],
+          "ko": [
+            "홈의 썰매 배지에 모두가 배달한 선물 수가 표시되며, 내 선물이 도착하면 숫자가 올라갑니다.",
+            "크리스마스 신발끈이 모든 신발에서 꼬인 지팡이 사탕 모양으로 보이며, 크리스마스 신발의 끈도 지팡이 사탕으로 바뀌었습니다.",
+            "이벤트 창에 산타의 실시간 추적기로 넘어가는 지도 버튼이 생겼고, 산타가 날기 시작하면 한 번 알려 드립니다.",
+            "이벤트의 진행 방식에 산타의 배달 설명이 추가되었습니다: 100걸음마다 선물 하나가 배달되며(가방 속 아이템이 아닌 숫자), 모두의 선물이 어떻게 자라고 크리스마스 아침에 열리는지 알려 줍니다.",
+            "새 버전을 처음 실행한 뒤에는 신발과 플레이어 카드가 더 빨리 열립니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.4.0",
       "sections": [

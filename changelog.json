@@ -1,6 +1,40 @@
 {
-  "latest": "3.6.2",
+  "latest": "3.7.0",
   "releases": [
+    {
+      "version": "3.7.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Santa's Sleigh: everyone's present under the tree now grows in plain sight, lit up with a gift tag. Tap the tag to see all five stages.",
+            "The present is redrawn so each stage is a clear step up, to a box wrapped in colorful lights and garland."
+          ],
+          "ko": [
+            "산타의 썰매: 트리 아래 모두의 선물이 이제 눈에 띄게 자라며, 불빛과 선물 태그가 함께 표시됩니다. 태그를 탭하면 다섯 단계를 모두 볼 수 있습니다.",
+            "선물이 새로 그려져 단계마다 확실히 달라지며, 마지막에는 알록달록한 전구와 가랜드로 감싼 상자가 됩니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Restyle: effects are a grid of tiles, your pick lights up, and the cost and CHANGE EFFECT stay pinned at the bottom."
+          ],
+          "ko": [
+            "스타일 변경: 효과가 타일 그리드로 표시되고, 고른 효과가 빛나며, 비용과 효과 변경 버튼이 아래에 고정됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Models tab: your lace and charm show only on the model you wear."
+          ],
+          "ko": [
+            "모델 탭: 끈과 참은 착용한 모델에만 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.6.2",
       "sections": [

@@ -1,6 +1,37 @@
 {
-  "latest": "3.6.1",
+  "latest": "3.6.2",
   "releases": [
+    {
+      "version": "3.6.2",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Models are looks only: you level up, not the shoe. The model you wear shows WORN, and level-up alerts speak to you."
+          ],
+          "ko": [
+            "모델은 외형일 뿐입니다: 레벨업하는 것은 신발이 아니라 여러분입니다. 착용한 모델에는 착용 중이 표시되고, 레벨업 알림도 여러분에게 말합니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Santa's Sleigh counts only the steps walked after the main event ended; the present still grows at the same world steps.",
+            "Santa's map: the trip bar and its pace tick, and the North Pole, are no longer hidden, and Santa's path stays clear of the labels and edges.",
+            "The tracking notification no longer squeezes out your steps while you level up or repair.",
+            "Home's level badge stays on screen, clear of the Christmas Lights border and the event coin.",
+            "Inventory: the shoe shows no level, and lace cards name their effect."
+          ],
+          "ko": [
+            "산타의 썰매는 메인 이벤트가 끝난 뒤 걸은 걸음만 셉니다. 선물은 이전과 같은 전 세계 걸음 수에서 자랍니다.",
+            "산타의 지도: 여행 바와 페이스 표시, 북극이 더 이상 가려지지 않고, 산타의 경로가 글자와 가장자리를 피해 갑니다.",
+            "레벨업이나 수리 중에도 추적 알림이 걸음 수를 가리지 않습니다.",
+            "홈의 레벨 배지가 화면 안에 머물며 Christmas Lights 테두리와 이벤트 코인에 겹치지 않습니다.",
+            "인벤토리: 신발에 레벨이 표시되지 않고, 끈 카드에 효과 이름이 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.6.1",
       "sections": [

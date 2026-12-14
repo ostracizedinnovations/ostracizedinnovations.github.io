@@ -1,6 +1,37 @@
 {
-  "latest": "3.5.0",
+  "latest": "3.6.1",
   "releases": [
+    {
+      "version": "3.6.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Santa's map starts over: he leaves the North Pole and flies one trip round the world, moved only by everyone's steps.",
+            "Santa glides on live on the map as steps arrive, dropping a present on each city he reaches.",
+            "A trip bar shows whether the world is on pace to reach all 50 cities by Christmas morning.",
+            "If Santa falls short, everyone's present holds less for the cities he missed, and the Sleigh Bell needs all 50."
+          ],
+          "ko": [
+            "산타의 지도가 새로 시작됩니다: 산타는 북극에서 출발해 세계를 한 바퀴 돌며, 모두의 걸음으로만 움직입니다.",
+            "걸음이 들어올 때마다 지도 위의 산타가 실시간으로 날아가며 도착한 도시마다 선물을 떨어뜨립니다.",
+            "여행 바에서 크리스마스 아침까지 50개 도시에 모두 도착할 수 있는 속도인지 확인할 수 있습니다.",
+            "산타가 모든 도시에 도착하지 못하면 놓친 도시만큼 모두의 선물이 줄어들며, 썰매 방울은 50개 도시를 모두 방문해야 받을 수 있습니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The Christmas shoe shows the candy-cane laces only with the Christmas lace; with any other lace it shows that lace's own color and print.",
+            "Home: the event coin is back on the shoe card, higher up, with the Christmas Lights border on, and the thin gray line under the top bar is gone."
+          ],
+          "ko": [
+            "크리스마스 신발은 크리스마스 신발끈을 착용했을 때만 사탕 지팡이 끈을 보여주며, 다른 신발끈을 착용하면 그 신발끈의 색상과 무늬를 보여줍니다.",
+            "홈: 크리스마스 조명 테두리를 사용할 때 이벤트 코인이 다시 신발 카드 위, 더 높은 곳에 표시되며, 상단 바 아래의 얇은 회색 선이 사라졌습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.5.0",
       "sections": [

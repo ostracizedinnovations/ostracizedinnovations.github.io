@@ -1,6 +1,52 @@
 {
-  "latest": "3.7.0",
+  "latest": "3.8.0",
   "releases": [
+    {
+      "version": "3.8.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Ranks: Stroller, Hiker, Trekker and Trailblazer replace shoe rarity. Your rank shows on Home, Profile, Leaders and your player card.",
+            "Ranking up pays a crate of your new rank and a Crate Key.",
+            "New cards for laces, charms, models, keys, gems and blueprints.",
+            "Your first crate counts down on the crate bar, with a marker on your goal line."
+          ],
+          "ko": [
+            "등급: 스트롤러, 하이커, 트레커, 트레일블레이저가 신발 희귀도를 대신합니다. 등급은 홈, 프로필, 리더, 플레이어 카드에 표시됩니다.",
+            "등급이 오르면 새 등급의 상자와 Crate Key를 받습니다.",
+            "끈, 참, 모델, 키, 젬, 설계도 카드가 새로워졌습니다.",
+            "첫 상자까지 남은 걸음이 상자 바에 표시되고, 목표 줄에 표시가 생깁니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Tier up fits one screen and lists everything your next rank unlocks.",
+            "Ready keys on Home glow, and a finished repair stamps REPAIRED with how much it fixed.",
+            "The tutorial explains ranks, with the rank ladder on its TIER UP page."
+          ],
+          "ko": [
+            "티어 업이 한 화면에 들어오고, 다음 등급에서 열리는 것을 모두 보여 줍니다.",
+            "홈의 준비된 버튼이 빛나고, 수리가 끝나면 얼마나 고쳤는지와 함께 수리 완료가 찍힙니다.",
+            "튜토리얼이 등급을 설명하며, 티어 업 페이지에 등급 사다리가 나옵니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Step tracking restarts when you start walking after Android closed it in the background.",
+            "Level up and repair timers finish while you stand still.",
+            "Your best day's steps, distance and calories are the same day."
+          ],
+          "ko": [
+            "Android가 백그라운드에서 닫은 뒤에도 걷기 시작하면 걸음 추적이 다시 시작됩니다.",
+            "가만히 있어도 레벨업과 수리 타이머가 끝납니다.",
+            "최고 기록의 걸음, 거리, 칼로리가 같은 날로 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.7.0",
       "sections": [

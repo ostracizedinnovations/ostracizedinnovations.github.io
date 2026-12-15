@@ -1,6 +1,39 @@
 {
-  "latest": "3.8.0",
+  "latest": "3.8.1",
   "releases": [
+    {
+      "version": "3.8.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "From Hiker rank up, crates drop at better odds: Hiker 3% Legendary and 11% Rare, Trekker 7% and 25%, Trailblazer 18% and 38%.",
+            "A Walk Boost now gives 2.5x crate chance (was 2x). The daily crate cap is unchanged."
+          ],
+          "ko": [
+            "하이커 등급부터 상자 확률이 좋아집니다: 하이커 전설 3%, 레어 11%, 트레커 7%, 25%, 개척자 18%, 38%.",
+            "워크 부스트의 상자 확률이 2.5배가 됩니다(이전 2배). 하루 상자 한도는 그대로입니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Coming back to WALKn no longer shows a frozen picture of Home for several seconds.",
+            "RESTART after an update download now installs, and if Google Play refuses, the update chip says so with TRY AGAIN.",
+            "Inventory card borders now show all the way around their bottom corners.",
+            "The lower part of the level badge taps LEVEL UP / TIER UP; only its top opens The Path Ahead.",
+            "Back on a tier up opened from Home now returns to Home."
+          ],
+          "ko": [
+            "WALKn으로 돌아올 때 홈 화면이 몇 초 동안 멈춘 그림으로 보이지 않습니다.",
+            "업데이트를 받은 뒤 다시 시작을 누르면 설치되며, Google Play가 거부하면 업데이트 칩에 다시 시도가 표시됩니다.",
+            "인벤토리 카드 테두리가 아래 모서리까지 모두 보입니다.",
+            "레벨 배지의 아래쪽을 누르면 레벨 업 / 티어 업이 되고, 위쪽만 앞으로의 길을 엽니다.",
+            "홈에서 연 티어 업에서 뒤로 가면 홈으로 돌아갑니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.8.0",
       "sections": [

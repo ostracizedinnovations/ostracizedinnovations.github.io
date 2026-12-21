@@ -1,6 +1,48 @@
 {
-  "latest": "3.8.1",
+  "latest": "3.9.0",
   "releases": [
+    {
+      "version": "3.9.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Winter crates, Dec 21 to Mar 20: 1 in 20 crates is a snowy Winter crate that holds a winter charm until you own it.",
+            "Four winter charms: Snowflake, Mitten, Snowman and Penguin. Wear the Penguin and it waves on Home.",
+            "Carved Ice card border and the Snow Crust shoe finish, from Winter crates.",
+            "Brisk Walk charm effect: +5% Foot Prints and crate chance on steps walked at 120+ steps a minute, with a live pace gauge on Home."
+          ],
+          "ko": [
+            "겨울 상자 (12월 21일 ~ 3월 20일): 상자 20개 중 1개는 눈 덮인 겨울 상자이며, 아직 없는 겨울 참을 담고 있습니다.",
+            "겨울 참 4종: 눈송이, 벙어리장갑, 눈사람, 펭귄. 펭귄을 착용하면 홈에서 손을 흔듭니다.",
+            "겨울 상자에서 얼음 조각 카드 테두리와 눈 껍질 신발 마감을 얻을 수 있습니다.",
+            "빠른 걸음 참 효과: 분당 120보 이상으로 걸은 걸음에 발자국과 상자 확률 +5%, 홈에 실시간 페이스 게이지가 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Gear: a filter drop-down on every item tab, and Winter and event shelves with how many you have found.",
+            "Home: the crate-full alert and the waiting bar now sit inside the shoe card, and the Walk Boost coins carry a rocket."
+          ],
+          "ko": [
+            "장비: 모든 아이템 탭에 필터 드롭다운이 생기고, 겨울과 이벤트 선반에 찾은 개수가 표시됩니다.",
+            "홈: 상자 슬롯 가득 참 알림과 대기 바가 신발 카드 안에 있으며, 워크 부스트 코인에 로켓이 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The shoe on Home no longer covers its alert lines.",
+            "The REPAIRED animation plays to the end."
+          ],
+          "ko": [
+            "홈의 신발이 더 이상 알림 줄을 가리지 않습니다.",
+            "수리 완료 애니메이션이 끝까지 재생됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.8.1",
       "sections": [

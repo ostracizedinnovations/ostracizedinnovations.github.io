@@ -1,6 +1,43 @@
 {
-  "latest": "3.9.0",
+  "latest": "3.10.0",
   "releases": [
+    {
+      "version": "3.10.0",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Gift Wrap's 10th crate now comes out of Santa's Bag: the charm on your shoe pops open, a gold star flies to the crate and it turns one tier higher in its slot.",
+            "The red Christmas charm is now called Santa's Bag.",
+            "A lace or charm that lowered a job's price or raised its odds (Tier Saver, Lucky Tier, Step Ladder, Heel-to-Toe, Clear the Trail, Nitro) stays on the shoe until that job's timer ends.",
+            "A tier up's ticket shows the odds it really rolled.",
+            "New icons and names: Double Knot is now Tier Saver, Lucky Knot is now Lucky Tier.",
+            "Gear: the equipped item is the first card of its own shelf."
+          ],
+          "ko": [
+            "선물 포장의 10번째 상자가 이제 산타의 가방에서 나옵니다: 신발의 참이 열리며 금빛 별이 상자로 날아가고, 상자가 슬롯에서 한 등급 올라갑니다.",
+            "빨간 크리스마스 참의 이름이 산타의 가방으로 바뀌었습니다.",
+            "작업의 가격을 낮추거나 확률을 올린 끈이나 참(티어 절약, 행운의 티어, 디딤 사다리, 뒤꿈치에서 앞꿈치로, 길 트기, 니트로)은 그 작업의 타이머가 끝날 때까지 신발에 남습니다.",
+            "티어 업 티켓에 실제로 적용된 확률이 표시됩니다.",
+            "새 아이콘과 이름: 더블 매듭은 티어 절약, 행운 매듭은 행운의 티어가 되었습니다.",
+            "장비: 착용 중인 아이템이 자기 선반의 첫 번째 카드로 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "STEPS TODAY shows your live count on every tab and the moment you open the app.",
+            "Reward crates and the event presents count show their real value as soon as you open the app.",
+            "Changing a lace or charm no longer ends a running Warm Start or resets how many you have had today."
+          ],
+          "ko": [
+            "오늘 걸음 수가 모든 탭과 앱을 여는 순간 실시간으로 표시됩니다.",
+            "보상 상자와 이벤트 선물 수가 앱을 열자마자 실제 값으로 표시됩니다.",
+            "끈이나 참을 바꿔도 진행 중인 웜 스타트가 끝나거나 오늘 횟수가 초기화되지 않습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.9.0",
       "sections": [

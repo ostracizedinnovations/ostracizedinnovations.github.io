@@ -3,7 +3,8 @@
 # .github/weather/. This copy is the source; change it here first.
 # The files go to the `weather` branch as ONE commit that is replaced each hour, so the site itself
 # (main) never rebuilds and the branch never grows. A failed run leaves the last files up: each run
-# covers the next 12 hours, so the phones miss nothing until 12 hours of runs have failed.
+# covers the next 48 hours, so the phones miss nothing until 48 hours of runs have failed (GitHub
+# starts our schedules 6 to 10 hours late, measured on CI 12-16 to 12-22).
 name: weather
 on:
   workflow_dispatch:
@@ -24,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install --quiet numpy==2.5.5 eccodes==2.51.0
-      - run: python .github/weather/weather_file.py out --hours 12
+      - run: python .github/weather/weather_file.py out --hours 48
       - name: Replace the weather branch
         env:
           GH_TOKEN: ${{ github.token }}

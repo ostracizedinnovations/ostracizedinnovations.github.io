@@ -1,0 +1,42 @@
+# Publishes the shared temperature files WALKn reads (docs/design/winter-chance-1221/HANDOFF.md).
+# Lives in the PUBLIC site repo as .github/workflows/weather.yml, with weather_file.py beside it in
+# .github/weather/. This copy is the source; change it here first.
+# The files go to the `weather` branch as ONE commit that is replaced each hour, so the site itself
+# (main) never rebuilds and the branch never grows. A failed run leaves the last files up: each run
+# covers the next 12 hours, so the phones miss nothing until 12 hours of runs have failed.
+name: weather
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * 12,1,2,3 *'
+permissions:
+  contents: write
+  actions: write
+concurrency: weather
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy==2.5.5 eccodes==2.51.0
+      - run: python .github/weather/weather_file.py out --hours 12
+      - name: Replace the weather branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf 'Hourly temperature grids made by WALKn from NOAA GFS forecast data (public domain).\nModified; not an official NOAA product and not endorsed by NOAA.\n' > out/README.txt
+          cd out
+          git init -q -b weather
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .
+          git commit -q -m 'Hourly temperatures'
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" weather
+      - name: Stay enabled (GitHub stops schedules after 60 quiet days)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/weather.yml/enable"

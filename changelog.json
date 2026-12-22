@@ -1,6 +1,62 @@
 {
-  "latest": "3.11.0",
+  "latest": "3.12.0",
   "releases": [
+    {
+      "version": "3.12.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Outdoors at 40°F / 4°C or colder, 1 in 10 crates is a Winter crate instead of 1 in 20, while Winter crates drop. The crate bar shows the temperature and 2× WINTER CRATES.",
+            "Gear > FOUND shows one kind at a time: tap SHOES, LACES or CHARMS at the top.",
+            "The bottom menu icons are painted, bigger, and move when you open their tab."
+          ],
+          "ko": [
+            "야외 기온이 4°C(40°F) 이하이면 겨울 상자가 나오는 기간 동안 상자 20개 중 1개가 아닌 10개 중 1개가 겨울 상자입니다. 상자 바에 기온과 '겨울 상자 확률 2배'가 표시됩니다.",
+            "장비 > 발견에서 한 번에 한 종류만 표시됩니다: 위쪽의 신발, 끈, 참을 누르세요.",
+            "하단 메뉴 아이콘을 새로 그려 더 커졌으며, 탭을 열면 움직입니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "40 shoe prints and 12 lace prints are redrawn or cleaned up, on gear you already own too.",
+            "19 finishes look more like the real material, Marble, Damascus, Opal, Galaxy and Magma among them.",
+            "Rose Gold, Glow, Glitter and Enamel charms look better on every color.",
+            "Prints now show through every finish but Gold Leaf.",
+            "Santa's Bag's count is now a badge by your shoe, with its own animation.",
+            "Home shows how much XP is banked once your shoe is ready to level up.",
+            "Blueprints show the look you get on the right kind of item."
+          ],
+          "ko": [
+            "신발 프린트 40종과 끈 프린트 12종을 새로 그리거나 다듬었으며, 이미 가진 장비에도 적용됩니다.",
+            "Marble, Damascus, Opal, Galaxy, Magma를 포함한 마감 19종이 실제 소재에 더 가까워졌습니다.",
+            "Rose Gold, Glow, Glitter, Enamel 참이 모든 색상에서 더 보기 좋아졌습니다.",
+            "이제 Gold Leaf를 제외한 모든 마감에서 프린트가 비쳐 보입니다.",
+            "산타의 가방 횟수가 이제 신발 옆 배지로 표시되며, 전용 애니메이션이 있습니다.",
+            "신발의 레벨 업 준비가 완료되면 홈 화면에 적립된 경험치가 표시됩니다.",
+            "설계도에 실제로 얻는 모습이 해당 종류의 아이템으로 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Shoe finishes and laces load sooner after you open the app.",
+            "Dark laces show clearly on dark cards.",
+            "Small charms stay clean instead of breaking up into specks.",
+            "The Tailor's lace print tiles match the lace.",
+            "The Christmas event window opens with its title picture already in place."
+          ],
+          "ko": [
+            "앱을 연 뒤 신발 마감과 끈이 더 빨리 표시됩니다.",
+            "어두운 끈이 어두운 카드에서도 잘 보입니다.",
+            "작은 참이 점으로 깨지지 않고 깔끔하게 표시됩니다.",
+            "수선공의 끈 프린트 타일이 실제 끈과 일치합니다.",
+            "크리스마스 이벤트 창이 제목 그림이 표시된 상태로 열립니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.11.0",
       "sections": [

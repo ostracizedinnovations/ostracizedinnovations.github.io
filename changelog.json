@@ -1,6 +1,52 @@
 {
-  "latest": "3.10.0",
+  "latest": "3.11.0",
   "releases": [
+    {
+      "version": "3.11.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "The Snowflakes shoe print is now a Winter crate prize, and it looks like snow: white flakes on every color, pale ice blue on white."
+          ],
+          "ko": [
+            "Snowflakes 신발 프린트를 이제 겨울 상자에서 얻을 수 있으며, 모든 색상 위에 흰 눈송이로, 흰색 위에는 옅은 얼음빛으로 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Liquid Chrome is a true mirror and Holographic is a smooth, soft rainbow foil, on shoes, laces and charms.",
+            "Suede, Canvas, Brushed Metal, Patent Leather, Carbon Fiber, Gold Leaf, Pebbled, Reflective and Snakeskin are redrawn to look like the real material.",
+            "Shoe prints are cleaner and show on every color, very dark and very pale ones included.",
+            "Lace finishes keep their true colors and cover the whole lace, and lace prints have clean edges.",
+            "Shoe finishes follow the shoe's seams and shading, and no longer turn your color gray."
+          ],
+          "ko": [
+            "Liquid Chrome은 진짜 거울처럼, Holographic은 매끄럽고 부드러운 무지개 포일처럼 신발, 끈, 참에 표시됩니다.",
+            "Suede, Canvas, Brushed Metal, Patent Leather, Carbon Fiber, Gold Leaf, Pebbled, Reflective, Snakeskin 마감을 실제 소재처럼 새로 그렸습니다.",
+            "신발 프린트가 더 깔끔해졌으며, 아주 어둡거나 아주 옅은 색상을 포함한 모든 색상에서 잘 보입니다.",
+            "끈 마감이 본래 색상을 유지하며 끈 전체를 덮고, 끈 프린트의 가장자리가 깔끔해졌습니다.",
+            "신발 마감이 신발의 봉제선과 음영을 따르며, 더 이상 색상을 회색으로 만들지 않습니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Shoes show faster on Leaders, in Gear and on item cards, most of all Athletic Glide and Athletic Hiker.",
+            "Restyling a shoe model you are not wearing no longer puts that model on.",
+            "Home no longer hitches when a finish finishes loading.",
+            "Rank names on their plate are clean and readable in Korean."
+          ],
+          "ko": [
+            "리더보드, 장비, 아이템 카드에서 신발이 더 빨리 표시되며, Athletic Glide와 Athletic Hiker에서 가장 크게 빨라졌습니다.",
+            "착용하지 않은 신발 모델의 스타일을 변경해도 더 이상 그 모델이 착용되지 않습니다.",
+            "마감을 불러올 때 홈 화면이 더 이상 끊기지 않습니다.",
+            "명판의 랭크 이름이 한국어로 깔끔하고 읽기 쉽게 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.10.0",
       "sections": [

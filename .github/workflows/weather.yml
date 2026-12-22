@@ -8,7 +8,8 @@ name: weather
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 * * 12,1,2,3 *'
+    # Four starts an hour: GitHub starts schedules late or drops them (12-22: 16:23 and 17:23 UTC never came).
+    - cron: '8,23,38,53 * * 12,1,2,3 *'
 permissions:
   contents: write
   actions: write

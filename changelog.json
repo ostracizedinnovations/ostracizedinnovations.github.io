@@ -1,6 +1,54 @@
 {
-  "latest": "3.13.0",
+  "latest": "3.14.0",
   "releases": [
+    {
+      "version": "3.14.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Five new charms you can restyle: Acorn, Backpack, Lantern, Owl and Turtle.",
+            "Two new Winter charms: a Legendary Cardinal that flutters on Home, and a Rare Pinecone with red berries.",
+            "Charms show a rarity: the more detailed the charm, the rarer. A charm drops only from a crate of its own rarity or better."
+          ],
+          "ko": [
+            "스타일을 바꿀 수 있는 새 참 5종: 도토리, 배낭, 랜턴, 부엉이, 거북이.",
+            "새 겨울 참 2종: 홈 화면에서 날갯짓하는 Legendary 홍관조와 빨간 열매가 달린 Rare 솔방울.",
+            "참에 등급이 표시됩니다. 더 정교한 참일수록 등급이 높습니다. 참은 같은 등급 이상의 상자에서만 나옵니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Tiering up a gem costs half the Foot Prints: 450 into Rare, 1,125 into Legendary.",
+            "You can go back from the last restyle screen and keep your picks.",
+            "The waiting bar on the shoe card is brighter, with larger words.",
+            "Gear > FOUND opens smoothly.",
+            "One card shows the effect you picked and what it does.",
+            "How It Works on Leaders says what Rarity Gems really do."
+          ],
+          "ko": [
+            "Gem 티어 업에 드는 Foot Prints가 절반으로 줄었습니다: Rare 450, Legendary 1,125.",
+            "스타일 변경의 마지막 화면에서 선택한 내용을 유지한 채 뒤로 갈 수 있습니다.",
+            "신발 카드의 대기 바가 더 밝아지고 글자가 커졌습니다.",
+            "장비 > 발견이 부드럽게 열립니다.",
+            "선택한 효과와 그 기능이 카드 하나에 표시됩니다.",
+            "순위표의 이용 방법에 Rarity Gem의 실제 용도가 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Your Christmas present always shows the Sleigh Bell at stage 5.",
+            "The opened present shows the Sleigh Bell it gave you."
+          ],
+          "ko": [
+            "크리스마스 선물의 5단계에 썰매 방울이 항상 표시됩니다.",
+            "열어 본 선물에 받은 썰매 방울이 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.13.0",
       "sections": [

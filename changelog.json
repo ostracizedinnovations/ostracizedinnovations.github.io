@@ -1,6 +1,39 @@
 {
-  "latest": "3.14.0",
+  "latest": "3.14.1",
   "releases": [
+    {
+      "version": "3.14.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Charms in Gear are sorted by rarity, best first, and the drop-down can show charms of one rarity.",
+            "Charm cards in Gear show the charm's rarity, and the frame takes its color.",
+            "Gift Wrap is shown as a Legendary effect. What it does has not changed."
+          ],
+          "ko": [
+            "장비의 참이 높은 등급부터 정렬되며, 목록에서 한 등급의 참만 볼 수 있습니다.",
+            "장비의 참 카드에 참의 등급이 표시되고 테두리도 그 등급의 색으로 바뀝니다.",
+            "선물 포장이 Legendary 효과로 표시됩니다. 효과 내용은 그대로입니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Restyling a shoe shows every color, print and finish you pick.",
+            "Shoes on Leaders and player cards always wear their own colors.",
+            "The small \"now\" picture on the Restyle screen always shows your shoe.",
+            "The Christmas 2026 bar in Gear shows its full name on small phones with large text."
+          ],
+          "ko": [
+            "신발 스타일을 변경할 때 선택한 색상, 무늬, 마감이 모두 바로 표시됩니다.",
+            "순위표와 플레이어 카드의 신발이 항상 자기 색상으로 표시됩니다.",
+            "스타일 변경 화면의 작은 현재 모습 그림에 항상 신발이 표시됩니다.",
+            "글자를 크게 설정한 작은 휴대폰에서도 장비의 Christmas 2026 막대에 이름이 모두 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.14.0",
       "sections": [

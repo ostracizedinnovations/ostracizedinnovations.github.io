@@ -1,6 +1,56 @@
 {
-  "latest": "3.12.0",
+  "latest": "3.13.0",
   "releases": [
+    {
+      "version": "3.13.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Settings > Stride has an outdoor check: whether you're outdoors right now, and whether the app is still learning your phone.",
+            "The player card shows more about the shoe: its name in its rarity color, its level or mastery, its Foot Prints and crate bonuses, and its worn effects, which you can tap.",
+            "A top-three walker's card opened from Leaders shows their medal."
+          ],
+          "ko": [
+            "설정 › 보폭에 야외 확인이 추가되었습니다. 지금 야외에 있는지, 앱이 아직 이 휴대폰에 맞춰 측정 중인지 표시합니다.",
+            "플레이어 카드에 신발 정보가 더 많이 표시됩니다. 등급 색상의 이름, 레벨 또는 숙련도, Foot Prints 및 상자 보너스, 탭해서 볼 수 있는 착용 효과가 표시됩니다.",
+            "순위표에서 상위 3위 사용자의 카드를 열면 메달이 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "The status says \"Counting inside\" only when you are not outdoors. Weak GPS under open sky now reads \"Counting\".",
+            "The logo's echo rings from the \"n\".",
+            "The walking figure on the Profile icon takes slower steps.",
+            "The Great Outdoors ring on Home goes out when you stop walking."
+          ],
+          "ko": [
+            "이제 야외가 아닐 때만 상태가 '실내 집계 중'으로 표시됩니다. 탁 트인 하늘 아래에서 GPS 신호가 약할 때는 '집계 중'으로 표시됩니다.",
+            "로고의 울림 효과가 'n'에서 퍼집니다.",
+            "프로필 아이콘의 걷는 사람이 더 천천히 걷습니다.",
+            "걷기를 멈추면 홈 화면의 '드넓은 야외' 고리가 꺼집니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Outdoor bonuses now need open sky. They start about a minute after you step outside, pay that first minute back, and end about a minute after you come in.",
+            "Great Outdoors pays for the outdoor part of a walk made with the app closed.",
+            "The Leaders podium plays its opening the first time you open it, and runs smoother.",
+            "A podium shoe lifts off sooner after your tap.",
+            "The crate counter is readable on small phones and with large text."
+          ],
+          "ko": [
+            "이제 야외 보너스는 탁 트인 하늘 아래에서만 적용됩니다. 밖으로 나간 뒤 약 1분 후에 시작되고 처음 1분의 보너스도 지급되며, 실내로 들어오면 약 1분 후에 끝납니다.",
+            "앱을 닫고 걸었을 때도 야외에서 걸은 만큼 '드넓은 야외' 보너스가 지급됩니다.",
+            "순위표 시상대의 시작 애니메이션이 처음 열 때부터 재생되며 더 부드럽게 움직입니다.",
+            "시상대의 신발을 탭하면 더 빨리 떠오릅니다.",
+            "작은 휴대폰이나 큰 글자 설정에서도 상자 수를 읽기 쉽습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.12.0",
       "sections": [

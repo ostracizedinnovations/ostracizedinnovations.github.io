@@ -1,6 +1,52 @@
 {
-  "latest": "3.15.0",
+  "latest": "3.16.0",
   "releases": [
+    {
+      "version": "3.16.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Home shows if each lace and charm effect is working and what it added today. Tap an effect for today and the last 7 days. Gear shows it too."
+          ],
+          "ko": [
+            "홈에서 끈과 참의 효과가 작동 중인지, 오늘 얼마나 더했는지 확인할 수 있습니다. 효과를 누르면 오늘과 지난 7일의 기록이 표시됩니다. 장비에서도 볼 수 있습니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "A charm's new effect goes on by itself when its timer ends. With WALKn closed, it goes on the next time you open it.",
+            "Restyle's charm effect pictures act out how each effect works.",
+            "Seven lace finishes look better: Patent Leather, Satin, Damascus, Corduroy, Brushed Metal, Suede and Pebbled. Laces you own change too.",
+            "The tier up ad adds 10 points to the odds, was 15. The odds without the ad are unchanged.",
+            "Gear counts down the time left on a repair or a new effect."
+          ],
+          "ko": [
+            "참의 새 효과는 타이머가 끝나면 자동으로 적용됩니다. WALKn이 닫혀 있었다면 다음에 열 때 적용됩니다.",
+            "스타일 변경의 참 효과 그림이 각 효과의 작동 방식을 움직임으로 보여 줍니다.",
+            "끈 마감 7종이 더 보기 좋아졌습니다: Patent Leather, Satin, Damascus, Corduroy, Brushed Metal, Suede, Pebbled. 이미 보유한 끈에도 적용됩니다.",
+            "티어 업 광고가 확률에 더하는 값이 15포인트에서 10포인트로 변경되었습니다. 광고 없이 시도할 때의 확률은 그대로입니다.",
+            "장비에서 수리와 새 효과 적용의 남은 시간이 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "GPS could stay on for hours and drain the battery, even with the phone lying still.",
+            "Outdoor bonuses no longer turn on at home. They start once you have open sky and are about 130 ft (40 m) from where you set off, and your first steps outside are still paid.",
+            "Fewer false steps from holding your phone in bed.",
+            "Everyone's present in the Christmas event shows the stage it has grown to."
+          ],
+          "ko": [
+            "휴대폰이 가만히 있어도 GPS가 몇 시간 동안 켜져 배터리를 소모하던 문제를 수정했습니다.",
+            "야외 보너스가 집 안에서 더 이상 켜지지 않습니다. 하늘이 트인 곳에서 출발 지점으로부터 약 40m 떨어지면 시작되며, 밖에서 걸은 첫 걸음도 지급됩니다.",
+            "침대에서 휴대폰을 들고 있을 때 잘못 집계되는 걸음이 줄었습니다.",
+            "크리스마스 이벤트의 모두의 선물에 현재까지 성장한 단계가 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.15.0",
       "sections": [

@@ -1,6 +1,46 @@
 {
-  "latest": "3.14.1",
+  "latest": "3.15.0",
   "releases": [
+    {
+      "version": "3.15.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Second Lap replaces Finish Line on charms that carry it. Hit your goal with it on, keep it on to 150% of the goal, and half of that day's goal reward pays again. The goal reward itself no longer gets +10%."
+          ],
+          "ko": [
+            "한 바퀴 더 효과가 기존 Finish Line 효과를 대체합니다. 참을 장착한 채 목표를 달성하고 목표의 150%까지 유지하면 그날 목표 보상의 절반이 한 번 더 지급됩니다. 목표 보상 자체의 +10%는 더 이상 적용되지 않습니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Lace and charm effects open at your rank: Uncommon at Hiker, Rare at Trekker, Legendary at Trailblazer.",
+            "Trail Journal and the Sleigh Bell pay every 2,500 steps you walk with the charm on. The count carries over midnight.",
+            "The cost page says which rank you need to wear the lace it recommends."
+          ],
+          "ko": [
+            "끈과 참의 효과가 등급에 따라 열립니다: Uncommon은 하이커, Rare는 트레커, Legendary는 개척자.",
+            "산책 일지와 썰매 방울은 참을 장착하고 2,500걸음을 걸을 때마다 지급됩니다. 걸음 수는 자정이 지나도 이어집니다.",
+            "비용 페이지에 추천 끈을 장착하는 데 필요한 등급이 표시됩니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Dawn Patrol, Night Raider and Saturday Surge pay for the hours you walked in, whenever you open the app.",
+            "At your rank's top level, the tracking notification says you're ready to rank up.",
+            "Closed several loopholes in effects, goals and backups."
+          ],
+          "ko": [
+            "새벽 순찰, 밤의 습격자, 주말의 질주는 앱을 언제 열어도 실제로 걸은 시간대에 맞게 지급됩니다.",
+            "등급의 최고 레벨에 도달하면 추적 알림에 등급 업 준비 완료라고 표시됩니다.",
+            "효과, 목표, 백업의 여러 허점을 막았습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.14.1",
       "sections": [

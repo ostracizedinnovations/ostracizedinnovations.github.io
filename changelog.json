@@ -1,6 +1,50 @@
 {
-  "latest": "3.16.0",
+  "latest": "3.17.0",
   "releases": [
+    {
+      "version": "3.17.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "What fits you: Settings opens with the lace and the charm that give you the most Foot Prints a day, from how you walk. SEE WHY ranks every effect you have.",
+            "The watch window is new. Installing, updating and reconnecting your watch each show what to do next, with your real tiles pictured.",
+            "Walk Boost burns: fire runs along the key and dies down as you walk the boost off."
+          ],
+          "ko": [
+            "나에게 맞는 장비: 평소 걷는 방식을 바탕으로 하루에 Foot Prints를 가장 많이 얻을 수 있는 끈과 참이 설정 맨 위에 표시됩니다. 이유 보기에서 보유한 모든 효과의 순위를 확인할 수 있습니다.",
+            "워치 창이 새로워졌습니다. 워치 설치, 업데이트, 재연결 시 다음에 할 일을 실제 타일 그림과 함께 보여 줍니다.",
+            "걷기 부스트가 타오릅니다. 불꽃이 버튼을 따라 번지며, 부스트를 걸어서 사용할수록 줄어듭니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Stronger effects: Warm Start +40%, Tier Saver 25% off, Lucky Tier +5%, Clear the Trail 20% off, Overtime +25%, Great Outdoors +20%, Saturday Surge +30%, Pollen Path +2%. Cocoa Break is +45%.",
+            "Two effects that did nothing now pay. Tall Order lifts 4% of crates one tier higher. Second Wind gives +20% Foot Prints while damage is under 50%.",
+            "Tier Saver and Lucky Tier are now Uncommon, Wake-Up Call is Rare and covers your first 500 steps, and Nitro is Legendary. What you wear stays on; putting it back on needs the new rank."
+          ],
+          "ko": [
+            "강화된 효과: 웜 스타트 +40%, 티어 절약 25% 할인, 행운의 티어 +5%, 길 트기 20% 할인, 연장전 +25%, 드넓은 야외 +20%, 주말의 질주 +30%, 꽃가루 길 +2%. 코코아 타임은 +45%입니다.",
+            "작동하지 않던 두 효과가 이제 적용됩니다. 한 단계 위로는 상자의 4%를 한 등급 높여 줍니다. 재충전은 손상이 50% 미만일 때 Foot Prints를 20% 더 줍니다.",
+            "티어 절약과 행운의 티어는 Uncommon, 모닝콜은 Rare(오늘 첫 500걸음에 적용), 니트로는 Legendary로 변경되었습니다. 지금 착용 중인 것은 그대로 유지되지만, 다시 착용하려면 새 등급에 맞는 랭크가 필요합니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Steps no longer drop as Too fast when GPS jumps on a walk.",
+            "Steps count without location. If physical activity is off too, Home says Not counting and shows a key to allow it.",
+            "While your shoe repairs or levels up, Home and the tracking notification say crate drops are paused too."
+          ],
+          "ko": [
+            "걷는 중 GPS가 튈 때 걸음이 '너무 빠름'으로 제외되던 문제를 수정했습니다.",
+            "위치 권한이 없어도 걸음이 집계됩니다. 신체 활동 권한도 없으면 홈에 집계되지 않는다고 표시되고, 허용 버튼이 나타납니다.",
+            "신발을 수리하거나 레벨 업하는 동안 상자 드롭도 일시 중지된다고 홈과 추적 알림에 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.16.0",
       "sections": [

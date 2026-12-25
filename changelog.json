@@ -1,6 +1,37 @@
 {
-  "latest": "3.17.0",
+  "latest": "3.17.1",
   "releases": [
+    {
+      "version": "3.17.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Crate Keys and Rarity Gems drop from crates half as often as before, and crates hold more look blueprints instead. Shoe models, charms and effects come as often as they did.",
+            "When you have found every item of one kind, its chance goes to the things you still have to find, not to keys and gems.",
+            "Restyle: Color, Print and Finish are keys beside the preview. They show your pick and stay in view as you scroll.",
+            "What fits you moved from Settings to the bottom of Profile > Stats."
+          ],
+          "ko": [
+            "상자에서 Crate Key와 Rarity Gem이 나오는 빈도가 절반으로 줄고, 그 대신 외형 설계도가 더 많이 나옵니다. 신발 모델, 참, 효과가 나오는 빈도는 그대로입니다.",
+            "한 종류의 아이템을 모두 찾으면 그 확률이 키와 Gem이 아니라 아직 찾지 못한 것들로 넘어갑니다.",
+            "스타일 변경: 색상, 프린트, 마감 버튼이 미리보기 옆에 있습니다. 고른 항목이 표시되며 스크롤해도 계속 보입니다.",
+            "나에게 맞는 장비가 설정에서 프로필 > 통계의 맨 아래로 옮겨졌습니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "While a charm's effect is being set or a gem is tiering up, its key says SPEED UP and opens the timer, where you can watch an ad to shorten it.",
+            "The Carved Ice border no longer shows small cut-off bits of frost beside its edges."
+          ],
+          "ko": [
+            "참 효과를 적용하거나 Gem을 티어 업하는 동안 버튼에 시간 단축이 표시되고, 누르면 광고를 보고 시간을 줄일 수 있는 타이머가 열립니다.",
+            "Carved Ice 테두리 옆에 잘린 서리 조각이 보이던 문제를 수정했습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.17.0",
       "sections": [

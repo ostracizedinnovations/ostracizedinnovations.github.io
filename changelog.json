@@ -1,6 +1,49 @@
 {
-  "latest": "3.18.0",
+  "latest": "3.18.1",
   "releases": [
+    {
+      "version": "3.18.1",
+      "sections": [
+        {
+          "heading": "Improved",
+          "lines": [
+            "Gear: a repair, a new effect or a gem tier up shows as a filling bar on its card. Tap the bar to play an ad that shortens the wait.",
+            "Restyle: a lace or charm is shown on the shoe you wear as you style it. Tap the shoe for a close-up, tap again to go back.",
+            "Change Effect: the window for a running effect has a new look, with the new effect moving and NOW and NEW side by side.",
+            "The update key in the top bar has a new look and moves, and What's new opens in the same style."
+          ],
+          "ko": [
+            "장비: 수리, 새 효과, 보석 티어 업의 진행 상황이 카드에 채워지는 바로 표시됩니다. 바를 누르면 광고를 보고 남은 시간을 줄일 수 있습니다.",
+            "스타일 변경: 끈이나 참을 꾸미는 동안 착용 중인 신발 위에서 바로 볼 수 있습니다. 신발을 누르면 가까이 보이고, 다시 누르면 돌아갑니다.",
+            "효과 변경: 진행 중인 효과 창이 새로워졌습니다. 새 효과가 움직이는 모습으로 보이고, 현재 효과와 새 효과가 나란히 표시됩니다.",
+            "상단 바의 업데이트 버튼이 움직이는 새로운 모습으로 바뀌었고, 업데이트 내용도 같은 스타일로 열립니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Outdoors: a walk among trees or buildings is picked up as outdoors again.",
+            "Change Effect: the window says IT IS ON when your new effect goes on. Its old COLLECT key could do nothing.",
+            "Restyle: picking a shoe finish such as Felt no longer freezes. It shows as picked at once and the shoe follows.",
+            "Restyle: dark colors on the color picker have a light line round them, so they are easy to see.",
+            "Crate opening: the odd shake and pulse by the lock, and on the prize cards while they wait, are gone.",
+            "Walk Boost: the fire on the boost bars burns behind the FREE · WATCH AN AD words, at its full height.",
+            "Gear: charms sit a little lower on their cards, clear of the top edge.",
+            "Leaders: the reset clock no longer runs over the header at the largest text size."
+          ],
+          "ko": [
+            "야외: 나무나 건물 사이를 걸을 때도 다시 야외로 인식합니다.",
+            "효과 변경: 새 효과가 적용되면 창에 적용됨이 표시됩니다. 이전의 받기 버튼은 눌러도 반응이 없을 수 있었습니다.",
+            "스타일 변경: Felt 같은 신발 마감을 골라도 더 이상 멈추지 않습니다. 고른 항목이 바로 표시되고 신발에 이어서 적용됩니다.",
+            "스타일 변경: 색상 선택의 어두운 색에 밝은 테두리가 생겨 쉽게 보입니다.",
+            "상자 열기: 자물쇠 옆과 대기 중인 보상 카드에서 보이던 어색한 흔들림과 깜박임이 사라졌습니다.",
+            "워크 부스트: 부스트 바의 불꽃이 무료 광고 보기 문구 뒤에서 온전한 높이로 타오릅니다.",
+            "장비: 참이 카드에서 조금 아래로 내려와 위쪽 가장자리에 닿지 않습니다.",
+            "순위표: 글자 크기를 가장 크게 해도 초기화 시계가 상단 영역을 벗어나지 않습니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.18.0",
       "sections": [

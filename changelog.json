@@ -1,6 +1,56 @@
 {
-  "latest": "3.17.1",
+  "latest": "3.18.0",
   "releases": [
+    {
+      "version": "3.18.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Crates, crate icons and Crate Keys have a new look everywhere in the app. A crate that is ready has a lit line across it.",
+            "Opening a crate is redrawn: the case rocks, its lid swings back, and solid 3D prizes and coins burst out over your Home screen. Your prize cards fly out one by one.",
+            "Crates on the crate bar now move: a new one drops in, a ready one rattles, and a Winter crate shakes off snow."
+          ],
+          "ko": [
+            "앱 전체에서 상자, 상자 아이콘, Crate Key의 모습이 새로워졌습니다. 열 준비가 된 상자에는 빛나는 선이 나타납니다.",
+            "상자 열기를 새로 그렸습니다. 상자가 흔들리고 뚜껑이 뒤로 젖혀지면 입체적인 보상과 동전이 홈 화면 위로 쏟아져 나옵니다. 보상 카드는 하나씩 튀어나옵니다.",
+            "상자 바의 상자가 이제 움직입니다. 새 상자는 떨어져 들어오고, 준비된 상자는 덜컹거리고, Winter 상자는 눈을 털어 냅니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Gem tier ups finish sooner: a Rare Gem takes 1 hour (was 2) and a Legendary Gem 3 hours (was 6). One already running keeps its time. The screen has a new look that matches your rank tier up.",
+            "What fits you now weighs crates, keys and gems for what they hold, so the pick is the better effect overall.",
+            "The Path Ahead no longer lists Silver to Prismatic badges, which your shoe stopped showing. Every one of those levels still has its prize."
+          ],
+          "ko": [
+            "Gem 티어 업이 더 빨리 끝납니다. Rare Gem은 1시간(이전 2시간), Legendary Gem은 3시간(이전 6시간)이 걸립니다. 이미 진행 중인 티어 업은 기존 시간을 유지합니다. 화면도 등급 티어 업과 같은 새 모습으로 바뀌었습니다.",
+            "나에게 맞는 장비가 이제 상자, 열쇠, Gem을 그 안에 담긴 가치로 따져 전체적으로 더 좋은 효과를 추천합니다.",
+            "앞으로의 길에 신발에서 더 이상 표시되지 않는 Silver부터 Prismatic까지의 배지가 나오지 않습니다. 해당 레벨의 보상은 모두 그대로입니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "After a pause, your first 8 steps in a row count together right away, and steps no longer stall or go missing while the app is busy or checks GPS.",
+            "The status above your steps says Counting only when steps count.",
+            "Tapping a tier up or effect notification opens its result. Crate and shoe notifications go to Home, and the daily goal one to Goals.",
+            "A running gem tier up shows on its gem's card in Gear with the time left.",
+            "Other players see your shoe's new look on Leaders. A very detailed look could leave the old shoe showing.",
+            "In the cold, your next empty crate slot keeps its + under the frost."
+          ],
+          "ko": [
+            "잠시 멈춘 뒤에도 처음 8걸음을 연속으로 걸으면 바로 함께 집계됩니다. 앱이 바쁘거나 GPS를 확인하는 동안에도 걸음이 멈추거나 누락되지 않습니다.",
+            "걸음 위의 상태는 걸음이 집계될 때만 집계 중으로 표시됩니다.",
+            "티어 업이나 효과 알림을 누르면 결과가 열립니다. 상자와 신발 알림은 홈으로, 일일 목표 알림은 목표로 이동합니다.",
+            "진행 중인 Gem 티어 업이 장비의 해당 Gem 카드에 남은 시간과 함께 표시됩니다.",
+            "다른 플레이어가 순위에서 내 신발의 새 모습을 볼 수 있습니다. 매우 세밀한 스타일은 이전 신발로 계속 표시될 수 있었습니다.",
+            "추운 날씨에도 다음 빈 상자 칸의 +가 서리 아래에 계속 보입니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.17.1",
       "sections": [

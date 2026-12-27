@@ -1,6 +1,52 @@
 {
-  "latest": "3.18.2",
+  "latest": "3.19.0",
   "releases": [
+    {
+      "version": "3.19.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "Important messages from WALKn show at the top of Home's alerts. Some carry a gift: tap CLAIM to take it.",
+            "If you report a problem, support can ask your phone for a fresh backup and its recent app errors. Nothing is sent unless you tap SEND, and it is deleted after 30 days.",
+            "We can now adjust prices, timers, chances, rewards and wording without an app update."
+          ],
+          "ko": [
+            "WALKn의 중요한 공지가 홈 알림 맨 위에 표시됩니다. 선물이 담긴 공지도 있으며, 받기를 누르면 받을 수 있습니다.",
+            "문제를 신고하면 지원팀이 휴대폰의 최신 백업과 최근 앱 오류를 요청할 수 있습니다. 보내기를 누르지 않으면 아무것도 전송되지 않으며, 보낸 내용은 30일 후 삭제됩니다.",
+            "이제 앱 업데이트 없이도 가격, 대기 시간, 확률, 보상, 문구를 조정할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Walking days your phone lost come back from your cloud backup, in Stats and in your week and month totals.",
+            "Support can return lost Foot Prints, Crate Keys, gems, laces and charms to your account.",
+            "A new phone or a reinstall also brings back your next crate progress, waiting crates and a goal change set for tomorrow."
+          ],
+          "ko": [
+            "휴대폰에서 사라진 걷기 기록이 클라우드 백업에서 돌아옵니다. 통계와 주간, 월간 합계에도 반영됩니다.",
+            "지원팀이 잃어버린 Foot Prints, 상자 열쇠, 보석, 끈, 참을 계정에 돌려드릴 수 있습니다.",
+            "새 휴대폰으로 바꾸거나 다시 설치해도 다음 상자 진행도, 대기 중인 상자, 내일로 예약한 목표 변경이 복원됩니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "A held crate stands wrapped in gold chains, and is bigger in the crate bar. Watch the ad and the chains fall.",
+            "Opening a crate is smoother.",
+            "Walk Boost has a gold title that says what it gives you, and bigger step counts.",
+            "The ad that doubles your goal reward is a gold button that shows the doubled amount."
+          ],
+          "ko": [
+            "보류된 상자가 금색 사슬에 묶여 있고 상자 바에서 더 크게 보입니다. 광고를 보면 사슬이 풀립니다.",
+            "상자 열기가 더 부드러워졌습니다.",
+            "워크 부스트에 혜택을 알려 주는 금색 제목이 생겼고 걸음 수가 더 크게 보입니다.",
+            "목표 보상을 두 배로 늘리는 광고 버튼이 금색으로 바뀌고 두 배가 된 보상을 보여 줍니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.18.2",
       "sections": [

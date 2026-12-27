@@ -8,8 +8,10 @@
   <link rel="canonical" href="https://walkn.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="WALKn — Step Counter and RPG" />
-  <meta property="og:description" content="Your steps build a shoe. A free step counter with a game on top, for Android and Wear OS. Nothing to buy." />
-  <meta property="og:image" content="https://walkn.app/img/hero.webp" />
+  <meta property="og:description" content="Your steps grow a shoe. A free step counter with a game on top, for Android and Wear OS. Nothing to buy." />
+  <meta property="og:image" content="https://walkn.app/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://walkn.app/" />
   <meta name="twitter:card" content="summary_large_image" />
   <!-- Structured data: tells search engines this page IS an app, not an article
@@ -32,12 +34,12 @@
         "url": "https://walkn.app/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.walkn.app.walkn",
         "installUrl": "https://play.google.com/store/apps/details?id=com.walkn.app.walkn",
-        "image": "https://walkn.app/img/hero.webp",
+        "image": "https://walkn.app/img/og.jpg",
         "screenshot": [
-          "https://walkn.app/img/hero.webp",
-          "https://walkn.app/img/crate.webp",
-          "https://walkn.app/img/leaderboard.webp",
-          "https://walkn.app/img/playercard.webp"
+          "https://walkn.app/img/panel_01.webp",
+          "https://walkn.app/img/panel_05.webp",
+          "https://walkn.app/img/panel_06.webp",
+          "https://walkn.app/img/panel_03.webp"
         ],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "publisher": { "@id": "https://walkn.app/#org" }
@@ -65,6 +67,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Roboto:ital,wght@1,900&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" />
   <link rel="preload" as="image" href="img/hero_road.webp" />
+  <script>/* Winter until Mar 20 2027, 07:00 UTC (the app's own season end), then it takes itself off: [data-w] holds a picture's Winter twin */
+    var WINTER = Date.now() < Date.UTC(2027, 2, 20, 7);
+    if (WINTER) document.documentElement.classList.add('winter');
+    function dressWinter() { if (WINTER) document.querySelectorAll('[data-w]').forEach(function (i) { i.src = i.dataset.w; i.removeAttribute('data-w'); }); }
+  </script>
   <style>
     :root {
       color-scheme: dark;
@@ -143,7 +150,7 @@
 
     /* the shoe stands in the pool of light (centre x 71.5 %, soles on y 79 % of the scene) and is
        inside the camera, so it rides the zoom; leaving the hero, the walker passes it */
-    .hero-shoe { --shoe: url(img/shoe_hero.webp); --shoe-ar: 845 / 432;
+    .hero-shoe { --shoe: url(img/shoe_tiger.webp); --shoe-ar: 845 / 432;
       position: absolute; left: 71.5%; top: 79.6%; width: 28%; transform: translate(-50%, -100%);
       transition: transform var(--move) var(--move-ease), opacity calc(var(--move) * .6) ease; }
     body:not([data-slide="0"]) .hero-shoe { transform: translate(-30%, -40%) scale(2.1); opacity: 0; }
@@ -178,13 +185,21 @@
       -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,.25) 30%, rgba(0,0,0,0) 62%);
               mask-image: linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,.25) 30%, rgba(0,0,0,0) 62%); }
     .hero-shoe .wet img { width: 100%; transform: scaleY(-1); opacity: .5; filter: url(#wet-reflect); }
-    /* the live loop (WALKN task 12-08c p15/p23, player-approved 2026-12-09): one transparent WebM of the app's own renders
-       (footprints, the level cog 9 -> 10, a Rare crate's real open), laid out in shoe widths S: a 2.4S x 1.43S box from
-       x -0.8S, its top 0.95S above the soles. Under the shoe render, which stays untouched; it begins and ends empty, so
-       the still shoe is the poster, and Safari (no VP9 alpha) and reduced motion simply never start it */
-    .hero-shoe .loop { position: absolute; left: -80%; top: 100%; width: 240%; aspect-ratio: 1440 / 858; transform: translateY(-66.43%);
-      pointer-events: none; opacity: 0; transition: opacity .4s ease; }
+    /* the hero loop (player's pick R, 12-27): the shoe takes four strides, the app's own steps plate counts them, the level
+       gem fills and pays its crate. The video (transparent VP9, Home's real widgets) and the strides share one 11 s clock:
+       the script at the end of the page starts both together, on every pass */
+    .hero-shoe .loop { position: absolute; left: -80%; top: 100%; width: 240%; max-width: none; aspect-ratio: 1440 / 858;
+      transform: translateY(-66.43%); pointer-events: none; opacity: 0; transition: opacity .4s; }
     .hero-shoe .loop.on { opacity: 1; }
+    .hero-shoe.walk .body { animation: hero-walk 11s linear 1 both; transform-origin: 88% 100%; }
+    .hero-shoe.walk .wet { animation: hero-walk-wet 11s linear 1 both; transform-origin: 88% 0; }
+    .hero-shoe.walk .contact { animation: hero-walk-contact 11s linear 1 both; }
+    .hero-shoe.walk .ao { animation: hero-walk-ao 11s linear 1 both; }
+    .hero-shoe.hold .body, .hero-shoe.hold .wet, .hero-shoe.hold .contact, .hero-shoe.hold .ao { animation-play-state: paused; }
+    @keyframes hero-walk { 0.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } 2.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } 3.455% { transform: translateY(0%) rotate(4.5deg) scaleY(1); } 4.727% { transform: translateY(-3.5%) rotate(5.5deg) scaleY(1); } 6.000% { transform: translateY(-4%) rotate(-3deg) scaleY(1); } 7.273% { transform: translateY(0%) rotate(-2.5deg) scaleY(1); } 7.909% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 9.091% { transform: translateY(0%) rotate(0deg) scaleY(1); } 10.182% { transform: translateY(0%) rotate(0deg) scaleY(1); } 11.636% { transform: translateY(0%) rotate(4.5deg) scaleY(1); } 12.909% { transform: translateY(-3.5%) rotate(5.5deg) scaleY(1); } 14.182% { transform: translateY(-4%) rotate(-3deg) scaleY(1); } 15.455% { transform: translateY(0%) rotate(-2.5deg) scaleY(1); } 16.091% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 17.273% { transform: translateY(0%) rotate(0deg) scaleY(1); } 18.364% { transform: translateY(0%) rotate(0deg) scaleY(1); } 19.818% { transform: translateY(0%) rotate(4.5deg) scaleY(1); } 21.091% { transform: translateY(-3.5%) rotate(5.5deg) scaleY(1); } 22.364% { transform: translateY(-4%) rotate(-3deg) scaleY(1); } 23.636% { transform: translateY(0%) rotate(-2.5deg) scaleY(1); } 24.273% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 25.455% { transform: translateY(0%) rotate(0deg) scaleY(1); } 26.545% { transform: translateY(0%) rotate(0deg) scaleY(1); } 28.000% { transform: translateY(0%) rotate(4.5deg) scaleY(1); } 29.273% { transform: translateY(-3.5%) rotate(5.5deg) scaleY(1); } 30.545% { transform: translateY(-4%) rotate(-3deg) scaleY(1); } 31.818% { transform: translateY(0%) rotate(-2.5deg) scaleY(1); } 32.455% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 33.636% { transform: translateY(0%) rotate(0deg) scaleY(1); } 100.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } }
+    @keyframes hero-walk-wet { 0.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } 2.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } 3.455% { transform: translateY(0%) rotate(-4.5deg) scaleY(1); } 4.727% { transform: translateY(3.43%) rotate(-5.5deg) scaleY(1); } 6.000% { transform: translateY(3.92%) rotate(3deg) scaleY(1); } 7.273% { transform: translateY(0%) rotate(2.5deg) scaleY(1); } 7.909% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 9.091% { transform: translateY(0%) rotate(0deg) scaleY(1); } 10.182% { transform: translateY(0%) rotate(0deg) scaleY(1); } 11.636% { transform: translateY(0%) rotate(-4.5deg) scaleY(1); } 12.909% { transform: translateY(3.43%) rotate(-5.5deg) scaleY(1); } 14.182% { transform: translateY(3.92%) rotate(3deg) scaleY(1); } 15.455% { transform: translateY(0%) rotate(2.5deg) scaleY(1); } 16.091% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 17.273% { transform: translateY(0%) rotate(0deg) scaleY(1); } 18.364% { transform: translateY(0%) rotate(0deg) scaleY(1); } 19.818% { transform: translateY(0%) rotate(-4.5deg) scaleY(1); } 21.091% { transform: translateY(3.43%) rotate(-5.5deg) scaleY(1); } 22.364% { transform: translateY(3.92%) rotate(3deg) scaleY(1); } 23.636% { transform: translateY(0%) rotate(2.5deg) scaleY(1); } 24.273% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 25.455% { transform: translateY(0%) rotate(0deg) scaleY(1); } 26.545% { transform: translateY(0%) rotate(0deg) scaleY(1); } 28.000% { transform: translateY(0%) rotate(-4.5deg) scaleY(1); } 29.273% { transform: translateY(3.43%) rotate(-5.5deg) scaleY(1); } 30.545% { transform: translateY(3.92%) rotate(3deg) scaleY(1); } 31.818% { transform: translateY(0%) rotate(2.5deg) scaleY(1); } 32.455% { transform: translateY(0%) rotate(0deg) scaleY(0.975); } 33.636% { transform: translateY(0%) rotate(0deg) scaleY(1); } 100.000% { transform: translateY(0%) rotate(0deg) scaleY(1); } }
+    @keyframes hero-walk-ao { 0.000% { opacity: 1.00; transform: scaleX(1.000); } 2.000% { opacity: 1.00; transform: scaleX(1.000); } 3.455% { opacity: 0.86; transform: scaleX(1.000); } 4.727% { opacity: 0.66; transform: scaleX(0.958); } 6.000% { opacity: 0.71; transform: scaleX(0.952); } 7.273% { opacity: 0.93; transform: scaleX(1.000); } 7.909% { opacity: 1.00; transform: scaleX(1.000); } 9.091% { opacity: 1.00; transform: scaleX(1.000); } 10.182% { opacity: 1.00; transform: scaleX(1.000); } 11.636% { opacity: 0.86; transform: scaleX(1.000); } 12.909% { opacity: 0.66; transform: scaleX(0.958); } 14.182% { opacity: 0.71; transform: scaleX(0.952); } 15.455% { opacity: 0.93; transform: scaleX(1.000); } 16.091% { opacity: 1.00; transform: scaleX(1.000); } 17.273% { opacity: 1.00; transform: scaleX(1.000); } 18.364% { opacity: 1.00; transform: scaleX(1.000); } 19.818% { opacity: 0.86; transform: scaleX(1.000); } 21.091% { opacity: 0.66; transform: scaleX(0.958); } 22.364% { opacity: 0.71; transform: scaleX(0.952); } 23.636% { opacity: 0.93; transform: scaleX(1.000); } 24.273% { opacity: 1.00; transform: scaleX(1.000); } 25.455% { opacity: 1.00; transform: scaleX(1.000); } 26.545% { opacity: 1.00; transform: scaleX(1.000); } 28.000% { opacity: 0.86; transform: scaleX(1.000); } 29.273% { opacity: 0.66; transform: scaleX(0.958); } 30.545% { opacity: 0.71; transform: scaleX(0.952); } 31.818% { opacity: 0.93; transform: scaleX(1.000); } 32.455% { opacity: 1.00; transform: scaleX(1.000); } 33.636% { opacity: 1.00; transform: scaleX(1.000); } 100.000% { opacity: 1.00; transform: scaleX(1.000); } }
+    @keyframes hero-walk-contact { 0.000% { opacity: 0.75; transform: scaleX(1.000); } 2.000% { opacity: 0.75; transform: scaleX(1.000); } 3.455% { opacity: 0.65; transform: scaleX(1.000); } 4.727% { opacity: 0.49; transform: scaleX(0.958); } 6.000% { opacity: 0.53; transform: scaleX(0.952); } 7.273% { opacity: 0.69; transform: scaleX(1.000); } 7.909% { opacity: 0.75; transform: scaleX(1.000); } 9.091% { opacity: 0.75; transform: scaleX(1.000); } 10.182% { opacity: 0.75; transform: scaleX(1.000); } 11.636% { opacity: 0.65; transform: scaleX(1.000); } 12.909% { opacity: 0.49; transform: scaleX(0.958); } 14.182% { opacity: 0.53; transform: scaleX(0.952); } 15.455% { opacity: 0.69; transform: scaleX(1.000); } 16.091% { opacity: 0.75; transform: scaleX(1.000); } 17.273% { opacity: 0.75; transform: scaleX(1.000); } 18.364% { opacity: 0.75; transform: scaleX(1.000); } 19.818% { opacity: 0.65; transform: scaleX(1.000); } 21.091% { opacity: 0.49; transform: scaleX(0.958); } 22.364% { opacity: 0.53; transform: scaleX(0.952); } 23.636% { opacity: 0.69; transform: scaleX(1.000); } 24.273% { opacity: 0.75; transform: scaleX(1.000); } 25.455% { opacity: 0.75; transform: scaleX(1.000); } 26.545% { opacity: 0.75; transform: scaleX(1.000); } 28.000% { opacity: 0.65; transform: scaleX(1.000); } 29.273% { opacity: 0.49; transform: scaleX(0.958); } 30.545% { opacity: 0.53; transform: scaleX(0.952); } 31.818% { opacity: 0.69; transform: scaleX(1.000); } 32.455% { opacity: 0.75; transform: scaleX(1.000); } 33.636% { opacity: 0.75; transform: scaleX(1.000); } 100.000% { opacity: 0.75; transform: scaleX(1.000); } }
 
     /* ---- the sections: one fills the screen at a time ---- */
     .stage { position: fixed; inset: 0; z-index: 1; }
@@ -501,7 +516,7 @@
     #features .copy { max-width: min(560px, 45vw); }
     @media (min-width: 761px) and (max-aspect-ratio: 4/5) {   /* an upright tablet: the crate under the copy */
       #features .feature { grid-template-columns: 1fr; gap: 0; } #features .copy { max-width: 600px; }
-      #features .crate-stage { height: min(40dvh, 460px); } #features .crate-wrap { justify-self: center; } }
+      #features .crate-wrap { justify-self: center; } }
     /* the phone screenshot is gone (player, 2026-09-30: "remove the screen shot and add an interactive crate opening
        sequence to crates for legendary"; "just do the crate not the entire frame"). Its placements: parts/05/placements*.jpg */
     /* the crate keeps the approved placement: on a landscape screen it stands on the golden-ratio line of the SCREEN,
@@ -516,7 +531,6 @@
          the stage is centred in the room between the copy and the rail (the drawn crate stays ~60 px clear of the copy) */
       #features .crate-wrap { position: absolute; transform: translateX(-50%); top: max(calc(var(--copy-top, 20dvh) - var(--ch) * .2), calc(var(--copy-mid, 50dvh) - var(--ch) * .63));
         left: max(calc(var(--copy-right, 60vw) + 24px + var(--ch) * .3926), calc((var(--copy-right, 60vw) + 100vw - 170px) / 2)); }
-      #features .crate-stage { height: var(--ch); }
     }
     /* the frame's own top/bottom room trimmed so the phone can grow without the fit-zoom shrinking everything: the top
        still clears the Play badge (it ends 73 px down), the bottom keeps a little air */
@@ -544,68 +558,8 @@
     .tiers img:nth-child(4) { height: 44px; }
     @keyframes crate-drop { 0% { opacity: 0; transform: translateY(-14px); } 55% { opacity: 1; transform: translateY(1px) scaleY(.96); }
       100% { opacity: 1; transform: none; } }
-    /* ---- the interactive Legendary crate: the app's OWN opening, rebuilt from its layers and its seq.json geometry
-       (assets/crates/legendary/open: hang_base, the padlock closed and sprung, unlocked, open_full, the beam, the glints).
-       Tap or click: the crate shakes (anticipation), the padlock springs and drops away, the lid bursts open in the
-       beam, the glints settle. It stays open. Nothing plays until asked, so there is no ambient loop. ---- */
+    /* ---- the interactive Legendary crate: the app's own opening (its painter, filmed), played on a tap; styles at the end of <head> ---- */
     .crate-wrap { display: flex; flex-direction: column; align-items: center; }
-    .crate-stage { position: relative; aspect-ratio: 1024 / 1304; height: min(62dvh, 560px); background: none; border: 0; padding: 0;
-      cursor: pointer; -webkit-tap-highlight-color: transparent; }
-    .crate-stage:focus-visible { outline: 1px solid rgba(235,232,225,.5); outline-offset: 6px; }
-    .crate-stage .cl { position: absolute; display: block; height: auto; max-width: none; pointer-events: none; }
-    .crate-stage .rig { position: absolute; inset: 0; transform-origin: 50% 88%; }
-    .cl-base { left: 8.984%; top: 29.755%; width: 85.742%; }
-    .cl-unlocked { left: 8.887%; top: 29.678%; width: 85.938%; opacity: 0; }
-    .cl-open { left: 6.641%; top: 22.776%; width: 87.402%; opacity: 0; transform-origin: 50% 100%; }
-    .lockg { position: absolute; left: 57.617%; top: 56.825%; width: 18.066%; aspect-ratio: 185 / 260; transform-origin: 50% 12%; }
-    .lockg .cl { left: 0; top: 0; width: 100%; }
-    .lockg .cl-lock-open { left: -2.70%; top: -0.77%; width: 103.24%; opacity: 0; }
-    .cl-beam { position: absolute; inset: 0; background: rgb(255,184,46); opacity: 0; pointer-events: none; mix-blend-mode: screen;
-      -webkit-mask: url(img/crate_l_beam.png) center / 100% 100% no-repeat; mask: url(img/crate_l_beam.png) center / 100% 100% no-repeat; }
-    .glint { position: absolute; width: 2.4%; aspect-ratio: 1; background: #fff6d8; opacity: 0; transform: translate(-50%, -50%) scale(0);
-      clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); pointer-events: none; }
-    .glint:nth-of-type(1) { left: 59.06%; top: 45.83%; --i: 0; }
-    .glint:nth-of-type(2) { left: 60.00%; top: 35.05%; --i: 1; }
-    .glint:nth-of-type(3) { left: 50.31%; top: 53.19%; --i: 2; }
-    .glint:nth-of-type(4) { left: 56.25%; top: 52.45%; --i: 3; }
-    .glint:nth-of-type(5) { left: 57.81%; top: 25.98%; --i: 4; }
-    .glint:nth-of-type(6) { left: 30.31%; top: 32.60%; --i: 5; }
-    .glint:nth-of-type(7) { left: 86.56%; top: 48.53%; --i: 6; }
-    .glint:nth-of-type(8) { left: 33.12%; top: 48.77%; --i: 7; }
-    .glint:nth-of-type(9) { left: 67.19%; top: 50.00%; --i: 8; }
-    .glint:nth-of-type(10) { left: 42.81%; top: 26.96%; --i: 9; }
-    .glint:nth-of-type(11) { left: 38.12%; top: 54.66%; --i: 10; }
-    .glint:nth-of-type(12) { left: 36.25%; top: 27.45%; --i: 11; }
-    .glint:nth-of-type(13) { left: 38.75%; top: 49.02%; --i: 12; }
-    .glint:nth-of-type(14) { left: 91.25%; top: 56.37%; --i: 13; }
-    /* the states the script steps through: s-antic, then s-unlock, then s-open (each keeps the ones before) */
-    .crate-stage.s-unlock .cl-lock { opacity: 0; }
-    .crate-stage.s-unlock .cl-lock-open { opacity: 1; }
-    .crate-stage.s-unlock .lockg { transform: translateY(105%) rotate(26deg); opacity: 0; }
-    .crate-stage.s-unlock .cl-base { opacity: 0; }
-    .crate-stage.s-unlock .cl-unlocked { opacity: 1; }
-    .crate-stage.s-open .cl-unlocked { opacity: 0; }
-    .crate-stage.s-open .cl-open { opacity: 1; }
-    .crate-stage.s-open .cl-beam { opacity: .55; }
-    @media (prefers-reduced-motion: no-preference) {
-      .crate-stage.s-antic .rig { animation: c-antic .9s cubic-bezier(.36,.07,.19,.97) both; }
-      .crate-stage.s-antic .lockg { animation: c-jiggle .9s ease-in-out both; }
-      .crate-stage.s-unlock .lockg { transition: transform .55s cubic-bezier(.55,0,.85,.4) .12s, opacity .2s ease .45s; }
-      .crate-stage.s-unlock .cl-base, .crate-stage.s-unlock .cl-unlocked { transition: opacity .18s ease; }
-      .crate-stage.s-open .cl-unlocked { transition: opacity .2s ease; }
-      .crate-stage.s-open .cl-open { animation: c-pop .65s cubic-bezier(.3,1.4,.5,1) both; }
-      .crate-stage.s-open .cl-beam { animation: c-beam 1.5s ease-out both; }
-      .crate-stage.s-open .glint { animation: c-glint 1.3s ease-out both; animation-delay: calc(.3s + var(--i) * 75ms); }
-    }
-    .crate-stage.snap * { transition: none !important; animation: none !important; }
-    @keyframes c-antic { 0% { transform: none; } 14% { transform: rotate(-1.8deg); } 28% { transform: rotate(1.6deg); }
-      42% { transform: rotate(-1.2deg) translateY(-.5%); } 56% { transform: rotate(1deg); } 72% { transform: rotate(-.5deg); } 100% { transform: none; } }
-    @keyframes c-jiggle { 0%, 100% { transform: none; } 20% { transform: rotate(-9deg); } 40% { transform: rotate(8deg); }
-      60% { transform: rotate(-6deg); } 80% { transform: rotate(4deg); } }
-    @keyframes c-pop { 0% { opacity: 0; transform: scale(.95); } 35% { opacity: 1; } 60% { transform: scale(1.035); } 100% { opacity: 1; transform: none; } }
-    @keyframes c-beam { 0% { opacity: 0; } 16% { opacity: 1; } 100% { opacity: .55; } }
-    @keyframes c-glint { 0% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(0); } 30% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(20deg); }
-      100% { opacity: 0; transform: translate(-50%, -50%) scale(.2) rotate(45deg); } }
     /* the invitation under it: a caption, not a control (the crate is the button); it fades once the crate is opened */
     .crate-cta { position: relative; z-index: 3;   /* above the crate's transparent lower edge, which covered it on phones */
       margin: -7% 0 0; display: inline-flex; align-items: center; gap: 9px; font: 500 13px/1 var(--editorial); letter-spacing: .01em;
@@ -2232,7 +2186,6 @@
       #features .wrap { padding-right: 36px; }   /* stacked: the rail is a thin strip of ticks here */
       #features .feature { grid-template-columns: 1fr; gap: 22px; }
       #features .copy { max-width: none; }
-      #features .crate-stage { height: min(40dvh, 380px); }
       #features .crate-wrap { margin-top: -4dvh; }
       .crate-facts { margin-top: 16px; }
       #boards .wrap { padding-right: 36px; }
@@ -2331,6 +2284,10 @@
       .gp.gp-corner { --h: 38px; top: 8px; right: 4px; }
       .rail button.on span { display: none; }
       .hint { bottom: 14px; }
+      /* phones: two prints, and the copy ends above them (four of them walked over its last line) */
+      .hint .trail { height: 38px; }
+      .hint .trail span:nth-child(n+3) { display: none; }
+      .hero .slide-inner { padding-bottom: 116px; }
       .cta { flex-wrap: nowrap; gap: 12px; }
       /* phones: the corner badge is the hero's badge, visible without looking for it; the frame's copy drops its own */
       .hero .cta .gp { display: none; }
@@ -2346,7 +2303,7 @@
       .hero h1 { font-size: clamp(34px, 9.4vw, 42px); margin: 0 0 12px; }
       .hero .lede { font-size: 14px; line-height: 1.5; }
       .cta { margin-top: 14px; }
-      .hero .slide-inner { padding-bottom: 56px; }
+      .hero .slide-inner { padding-bottom: 84px; }
     }
 
     /* ── ask 2026-10-08: the learned stride on the Real steps frame ── */
@@ -2413,6 +2370,45 @@
       .panels li { flex: 0 0 auto; width: min(46vw, 31vh); scroll-snap-align: start; }
     }
   </style>
+  <style>
+    /* 12-27: today's metal cases, the Tiger, and Winter (docs/design/site-art-1227) */
+    .tiers { gap: 14px; height: 42px; } .tiers img, .tiers img:nth-child(4) { height: 38px; }
+    .prizes .ik[src*="key_small"] { height: 19px; margin: -2px 0; }
+    .loot.l-crate { width: 24%; --r: -3deg; } .loot.l-crate .cbeam { left: -8%; width: 112%; top: -62%; }
+    .loot.l-key { left: 26.5%; top: 4%; width: 7.2%; --r: -14deg; }
+    .case-stage { position: relative; display: block; width: var(--cw); aspect-ratio: 431 / 247; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .case-stage:focus-visible { outline: 1px solid rgba(235,232,225,.5); outline-offset: 10px; }
+    /* the film's frame (1080 x 1200) around the shut case (334, 574, 431 x 247) */
+    .case-stage .fx { position: absolute; pointer-events: none; left: -77.494%; top: -232.389%; width: 250.58%; height: 485.83%; }
+    .case-stage .fx > * { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+    .case-stage canvas { opacity: 0; } .case-stage.live canvas { opacity: 1; } .case-stage.live .c-shut { opacity: 0; }
+    .case-stage .c-cap { position: absolute; left: 0; bottom: 0; width: 103.1%; max-width: none; pointer-events: none; transition: opacity .45s ease; }
+    .case-stage .c-cap[hidden] { display: none; } .case-stage.live .c-cap, .case-stage.done .c-cap { opacity: 0; }
+    .c-contact { position: absolute; left: 1%; right: 1%; bottom: -7%; height: 24%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(0,0,0,.8), rgba(0,0,0,.35) 60%, transparent); }
+    .c-pool { position: absolute; left: -42%; right: -42%; bottom: -52%; height: 112%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(255,214,150,.36), rgba(255,200,130,.13) 58%, transparent); }
+    #features .crate-wrap { --cw: min(54vw, 27dvh); padding: calc(var(--cw) * .42) 0 calc(var(--cw) * .1); margin-top: 0; } .crate-cta { margin-top: calc(var(--cw) * .09); }
+    @media (min-width: 761px) and (max-aspect-ratio: 4/5) { #features .crate-wrap { --cw: min(48vw, 28dvh); } }
+    @media (min-width: 761px) and (min-aspect-ratio: 4/5) {
+      #features .crate-wrap { padding: 0; margin: 0; --cw: min(430px, 54dvh, calc((100vw - 60px - var(--copy-right, 60vw) - 48px) / 1.66));
+        top: calc(var(--copy-mid, 50dvh) + 12px); left: calc((var(--copy-right, 60vw) + 100vw - 60px) / 2); transform: none; translate: -50% -50%; }
+      #features .crate-cta { position: absolute; top: 100%; white-space: nowrap; } }
+    @media (max-width: 760px) { .loot.l-crate { width: 30%; } .prizes .ik[src*="key_small"] { height: 11px; margin: 0; } .prizes .pz { margin-right: 2px; } .prizes tbody td { font-size: 11px; } }
+    /* a phone on its side: the crate stands beside the copy, in the flow */
+    @media (min-width: 761px) and (max-height: 500px) { #features .feature { grid-template-columns: minmax(0, 1fr) auto; gap: 150px; }
+      #features .crate-wrap { position: relative; left: auto; top: auto; translate: none; --cw: 300px; } }
+    /* Winter: two tiles of flakes moved by the compositor only (never a per-frame script), under every frame's copy */
+    .snow { display: none; }
+    .winter .snow { display: block; position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    .snow i { position: absolute; inset: -512px 0 0 -512px; }
+    .winter .snow .far { background: url(img/snow_far.png) 0 0 / 512px; animation: sn 26s linear infinite; }
+    .winter .snow .near { background: url(img/snow_near.png) 0 0 / 512px; animation: sn 13s linear infinite; }
+    @keyframes sn { to { transform: translate3d(512px, 512px, 0); } }
+    @media (prefers-reduced-motion: reduce) { .winter .snow i { animation: none; } }
+    .winter .topbar .wordmark { display: none; }
+    .winter .topbar .brand img.wm-w { display: block; width: 104px; height: auto; border-radius: 0; box-shadow: none; transform: none; margin: -9px 0 -3px; }
+    .topbar .brand img.wm-w[hidden] { display: none; }
+    @media (max-width: 350px) { .winter .topbar .brand img.wm-w { width: 60px; margin: -5px 0 -2px; } }
+  </style>
 </head>
 <body class="intro" data-slide="0">
 
@@ -2437,13 +2433,14 @@
         <div class="hero-shoe" data-tone="light">
           <div class="keylight"></div>
           <div class="contact"></div>
-          <div class="wet"><img src="img/shoe_hero.webp" alt="" /></div>
+          <div class="wet"><img src="img/shoe_tiger.webp" data-w="img/shoe_winter.webp" alt="" /></div>
           <div class="ao"></div>
-          <video class="loop" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-          <img class="body" src="img/shoe_hero.webp" alt="" width="845" height="432" />
+          <img class="body" src="img/shoe_tiger.webp" data-w="img/shoe_winter.webp" alt="" width="845" height="432" />
         </div>
+        <script>dressWinter()</script>
       </div>
     </div>
+    <div class="snow" aria-hidden="true"><i class="far"></i><i class="near"></i></div>
     <div class="road-fade"></div>
     <div class="road-dim"></div>
     <div class="road-tint"></div>
@@ -2451,7 +2448,7 @@
 
   <!-- 1 · THE CORNER: the mark and the key -->
   <header class="corner topbar" data-part="1"><i class="tb-progress" aria-hidden="true"></i>
-    <a class="brand" href="#top" aria-label="WALKn home"><img src="img/icon.png" alt="" width="38" height="38" /><span class="wordmark">W<span class="sa">A<i></i></span>LK<b>n</b></span></a>
+    <a class="brand" href="#top" aria-label="WALKn home"><img src="img/icon.png" alt="" width="38" height="38" /><img class="wm-w" src="img/icon.png" data-w="img/mark_winter.webp" alt="" hidden /><span class="wordmark">W<span class="sa">A<i></i></span>LK<b>n</b></span></a>
     <nav class="tb-nav" aria-label="Site">
       <span class="tb-mark" aria-hidden="true"></span><span class="tb-ghost" aria-hidden="true"></span>
       <a href="#top" class="tb-home" style="--n:0"><i class="tb-ic" style="--ico: url(img/icon_home.svg)" aria-hidden="true"></i>Home</a>
@@ -2570,7 +2567,7 @@
           <p data-s>Every step banks toward your next crate, so a miss is never wasted and there are no long dry spells. Open it with Foot Prints or a Key.</p>
           <ul class="crate-facts" data-s>
             <li>
-              <div class="tiers" aria-hidden="true"><img src="img/crate_common.webp" alt="" width="240" height="215" /><img src="img/crate_uncommon.webp" alt="" width="240" height="215" /><img src="img/crate_rare.webp" alt="" width="240" height="215" /><img src="img/crate_legendary.webp" alt="" width="240" height="215" /></div>
+              <div class="tiers" aria-hidden="true"><img src="img/case_0.webp" data-w="img/case_winter_0.webp" alt="" /><img src="img/case_1.webp" data-w="img/case_winter_1.webp" alt="" /><img src="img/case_2.webp" data-w="img/case_winter_2.webp" alt="" /><img src="img/case_3.webp" data-w="img/case_winter_3.webp" alt="" /></div>
               <b>Common to Legendary</b><span>Every crate has a tier, and the rarer the crate, the better what is inside. Higher ranks find rarer crates.</span>
             </li>
             <li><b>What&rsquo;s inside</b><span>Laces, charms, charm effects, shoe models, looks, Crate Keys and Rarity Gems. Nothing duplicates.</span></li>
@@ -2578,15 +2575,10 @@
           </ul>
         </div>
         <div class="crate-wrap" data-s>
-          <button class="crate-stage" type="button" aria-label="Open the Legendary crate">
-            <span class="rig">
-              <img class="cl cl-base" src="img/crate_l_base.webp" alt="" width="878" height="787" />
-              <img class="cl cl-unlocked" src="img/crate_l_unlocked.webp" alt="" width="880" height="789" />
-              <span class="lockg"><img class="cl cl-lock" src="img/crate_l_lock.webp" alt="" width="185" height="260" /><img class="cl cl-lock-open" src="img/crate_l_lock_open.webp" alt="" width="191" height="266" /></span>
-              <span class="cl-beam"></span>
-              <img class="cl cl-open" src="img/crate_l_open.webp" alt="" width="895" height="879" />
-              <i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i><i class="glint"></i>
-            </span>
+          <button class="case-stage" type="button" aria-label="Open the Legendary crate">
+            <i class="c-pool"></i><i class="c-contact"></i>
+            <span class="fx"><img class="c-shut" src="img/case_big_shut.webp" alt="" /><canvas width="1080" height="1200"></canvas></span>
+            <img class="c-cap" src="img/case_big_shut.webp" data-w="img/case_big_winter.webp" alt="" hidden />
           </button>
           <p class="crate-cta" aria-hidden="true"><span class="tap"><i></i></span><span class="tap-word">Tap the Crate to Open</span></p>
         </div>
@@ -2601,7 +2593,7 @@
           <p data-s>Everyone starts in the same plain pair. Every verified step goes into it, and what it becomes is down to how far you walk.</p>
           <ul class="gear-facts" data-s>
             <li><b>Level up, rank up</b><span>Level up as you walk and rank up from Stroller to Trailblazer. Every rank up pays a crate of your new rank and a Crate Key. Past level 40, every Mastery level adds Foot Prints and crate chance.</span></li>
-            <li><b>Laces and charms set your build</b><span>8 lace effects and 16 charm effects to find, from slower wear to bigger crate odds. One lace from day one, a charm from level 10.</span></li>
+            <li><b>Laces and charms set your build</b><span>8 lace effects and 17 charm effects to find, from slower wear to bigger crate odds. One lace from day one, a charm from level 10.</span></li>
             <li><b>Keep it repaired</b><span>Real distance wears it down. Keep it repaired, or your earnings fall.</span></li>
           </ul>
         </div>
@@ -2634,9 +2626,9 @@
             <table class="prizes">
               <thead><tr><th><span class="sr">Board</span></th><th class="m1">1st</th><th class="m2">2nd</th><th class="m3">3rd</th><th>Runner-ups</th></tr></thead>
               <tbody>
-              <tr><th scope="row">Daily</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td><td><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />25</span></td></tr>
-              <tr><th scope="row">Weekly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />300</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td></tr>
-              <tr><th scope="row">Monthly</th><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />600</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />500</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/icon_key.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td></tr>
+              <tr><th scope="row">Daily</th><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td><td><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />25</span></td></tr>
+              <tr><th scope="row">Weekly</th><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />2</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />300</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />100</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />50</span></td></tr>
+              <tr><th scope="row">Monthly</th><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />3</span><span class="pz"><img class="ik" src="img/loot_gem_rare.webp" alt="Rarity Gem" />1</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />600</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />500</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />3</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />400</span></td><td><span class="pz"><img class="ik" src="img/case_key_small.webp" alt="Keys" />2</span><span class="pz"><img class="if" src="img/foot_print.png" alt="Foot Prints" />200</span></td></tr>
               </tbody>
             </table>
             <p class="prize-note">Keys and gems match your rank: weekly 1st also wins a Rarity Gem, monthly 1st a rarer one. Runner-ups are the next 5 places, rising to 197 as more walkers qualify.</p>
@@ -2663,9 +2655,9 @@
             <img class="pd pd-3" src="img/podium_block_3.webp" alt="" />
             <img class="pr pr-1" src="img/podium_reflection_1.webp" alt="" />
             <img class="pd pd-1" src="img/podium_block_1.webp" alt="" />
-            <img class="ps ps-2" src="img/podium_shoe_2.webp" alt="" />
-            <img class="ps ps-3" src="img/podium_shoe_3.webp" alt="" />
-            <img class="ps ps-1" src="img/shoe_hero.webp" alt="" />
+            <img class="ps ps-2" src="img/shoe_circuit.webp" alt="" />
+            <img class="ps ps-3" src="img/shoe_gusto_wave.webp" alt="" />
+            <img class="ps ps-1" src="img/shoe_tiger.webp" alt="" />
           </div>
         </div>
       </div></div>
@@ -2790,19 +2782,19 @@
       <div class="slide-inner">
         <div class="final-body wrap fit">
           <div class="finale" data-s aria-hidden="true">
-            <span class="loot l-crate" style="--o: 0.00s; --f: 12.0s"><span class="bob"><i class="cbeam"></i><img src="img/crate_l_open.webp" alt="" /></span></span>
+            <span class="loot l-crate" style="--o: 0.00s; --f: 12.0s"><span class="bob"><i class="cbeam"></i><img src="img/case_open.webp" alt="" /></span></span>
             <div class="end-shoe">
               <div class="pool"></div>
               <div class="keylight"></div>
               <div class="contact"></div>
-              <div class="wet"><img src="img/shoe_tailor.webp" alt="" /></div>
+              <div class="wet"><img src="img/shoe_tiger_owl.webp" alt="" /></div>
               <div class="ao"></div>
-              <div class="lander"><img class="body" src="img/shoe_tailor.webp" alt="" width="845" height="432" /></div>
+              <div class="lander"><img class="body" src="img/shoe_tiger_owl.webp" alt="" width="845" height="432" /></div>
             </div>
             <span class="loot l-bolt" style="--o: 0.20s; --f: 11.0s"><span class="bob"><img src="img/streak_climb_poster.webp" alt="" /></span></span>
             <span class="loot l-gemL" style="--o: 0.08s; --f: 9.4s"><span class="bob"><img src="img/loot_gem_legendary.webp" alt="" /></span></span>
             <span class="loot l-gemR" style="--o: 0.34s; --f: 11.6s"><span class="bob"><img src="img/loot_gem_rare.webp" alt="" /></span></span>
-            <span class="loot l-key" style="--o: 0.14s; --f: 8.8s"><span class="bob"><img src="img/loot_key.webp" alt="" /></span></span>
+            <span class="loot l-key" style="--o: 0.14s; --f: 8.8s"><span class="bob"><img src="img/case_key.webp" alt="" /></span></span>
             <span class="loot l-fp" style="--o: 0.26s; --f: 10.2s"><span class="bob"><img src="img/foot_print.png" alt="" /></span></span>
             <i class="spark" style="--sx: -22cqw; --sy: -30cqh"></i><i class="spark" style="--sx: 18cqw; --sy: -34cqh"></i><i class="spark" style="--sx: 30cqw; --sy: -8cqh"></i><i class="spark" style="--sx: -30cqw; --sy: -6cqh"></i><i class="spark" style="--sx: -8cqw; --sy: -42cqh"></i><i class="spark" style="--sx: 26cqw; --sy: -26cqh"></i>
           </div>
@@ -2818,6 +2810,7 @@
   </main>
 
 
+  <script>dressWinter(); if (WINTER) document.querySelectorAll('.topbar .wm-w').forEach(function (i) { i.hidden = false; });</script>
   <script>
     (function () {
       var body = document.body, root = document.documentElement;
@@ -3779,24 +3772,6 @@
       var goInner = go;
       go = function (i, instant) { var before = cur; goInner(i, instant); if (cur !== before) keyArrive(slides[cur]); };
       setTimeout(function () { body.classList.remove('intro'); }, 1800);
-      // the hero loop: after the intro, only where transparent VP9 plays (not Safari) and motion is welcome; paused off the hero
-      (function () {
-        var v = document.querySelector('.hero-shoe .loop');
-        if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        var ua = navigator.userAgent;
-        if (/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(ua) || !v.canPlayType('video/webm; codecs="vp9"')) return;
-        function sync() {
-          if (document.hidden || body.getAttribute('data-slide') !== '0') v.pause();
-          else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-        }
-        setTimeout(function () {
-          v.src = 'img/hero_loop.webm';
-          v.addEventListener('playing', function () { v.classList.add('on'); }, { once: true });
-          sync();
-          document.addEventListener('visibilitychange', sync);
-          new MutationObserver(sync).observe(body, { attributes: true, attributeFilter: ['data-slide'] });
-        }, 1900);
-      })();
       // ---- 17 · the menu: open, close, and every item closing it on its way
       var mBtn = document.querySelector('.menu-btn'), menu = document.getElementById('site-menu'), mScrim = document.querySelector('.menu-scrim');
       function setMenu(open) {
@@ -3876,18 +3851,40 @@
       window.addEventListener('hashchange', function () { var i = indexOfId(location.hash.slice(1)); if (i >= 0) go(i); });
     })();
 
-    /* 5 · the Legendary crate: one tap opens it (antic 0.9 s, the padlock springs and drops, the lid bursts open) and it
-       STAYS open (player: "remove the ability to close it"); the hint under it fades once it has been opened */
+    /* 5 · the Legendary crate: one tap plays the app's own opening and it STAYS open; the hint under it fades. The film is
+       H.264, color over its matte, so it plays everywhere (Safari has no VP9 alpha); no WebGL or reduced motion: the open still */
     (function () {
-      var st = document.querySelector('.crate-stage'), cta = document.querySelector('.crate-cta');
-      if (!st) return;
-      var used = false;
+      var st = document.querySelector('.case-stage'); if (!st) return;
+      var cv = st.querySelector('canvas'), shut = st.querySelector('.c-shut'), cta = document.querySelector('.crate-cta'), sec = document.getElementById('features');
+      var still = matchMedia('(prefers-reduced-motion: reduce)').matches, v = document.createElement('video'), used = false;
+      v.muted = true; v.playsInline = true; v.preload = 'auto';
+      if (WINTER) st.querySelector('.c-cap').hidden = false;
+      function load() { if (!still && !v.src && sec.classList.contains('active')) v.src = 'img/case_open.mp4'; }
+      new MutationObserver(load).observe(sec, { attributes: true, attributeFilter: ['class'] }); load();
+      var gl = cv.getContext('webgl', { premultipliedAlpha: true, preserveDrawingBuffer: true }), ok = !!gl;
+    if (gl) {
+      var P = gl.createProgram();
+      [[gl.VERTEX_SHADER, 'attribute vec2 p;varying vec2 u;void main(){u=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}'],
+       [gl.FRAGMENT_SHADER, 'precision mediump float;varying vec2 u;uniform sampler2D t;void main(){vec3 c=texture2D(t,vec2(u.x,u.y*.5)).rgb;float a=texture2D(t,vec2(u.x,.5+u.y*.5)).r;float k=smoothstep(.012,.10,a);gl_FragColor=vec4(min(c,vec3(a))*k,a*k);}']
+      ].forEach(function (s) { var h = gl.createShader(s[0]); gl.shaderSource(h, s[1]); gl.compileShader(h); gl.attachShader(P, h); });
+      gl.linkProgram(P); gl.useProgram(P);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(0); gl.bindAttribLocation(P, 0, 'p'); gl.linkProgram(P); gl.useProgram(P); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+      gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+      [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(function (a) { gl.texParameteri(gl.TEXTURE_2D, a[0], a[1]); });
+    }
+      function draw() { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, v); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); st.classList.add('live'); }
+      function end() { st.classList.remove('live'); st.classList.add('done'); shut.src = 'img/case_big_open.webp'; }
       st.addEventListener('click', function () {
-        if (used) return;
-        used = true; st.classList.add('s-antic'); cta.classList.add('gone'); st.setAttribute('aria-label', 'The Legendary crate, opened');
-        setTimeout(function () { st.classList.add('s-unlock'); }, 900);
-        setTimeout(function () { st.classList.add('s-open'); st.style.cursor = 'default'; }, 1450);
+        if (used) return; used = true;
+        cta.classList.add('gone'); st.style.cursor = 'default'; st.setAttribute('aria-label', 'The Legendary crate, opened');
+        if (still || !ok) return end();
+        if (!v.src) v.src = 'img/case_open.mp4';
+        v.addEventListener('error', end);
+        (function tick() { if (v.readyState >= 2) draw(); if (!v.ended && !st.classList.contains('done')) requestAnimationFrame(tick); })();
+        var p = v.play(); if (p && p.catch) p.catch(end);
       });
+      window.__case = { v: v, draw: draw, st: st, cta: cta };
     })();
 
     /* 8 · the streak climb: plays from Spark each time the frame arrives, the ladder following the video's own clock;
@@ -4098,6 +4095,36 @@
         n = (n + 1) % PAL.length;
         chips.forEach(function (c, k) { c.style.backgroundColor = PAL[(n + k * 11) % PAL.length]; });
       }, 1600);
+    })();
+
+    /* the hero loop. Loaded after the page, never with reduced motion or data saver; it plays only while the hero shows.
+       A browser that cannot draw the video's transparency (Safari) keeps the still shoe */
+    (function () {
+      var h = document.querySelector('.hero-shoe'), c = navigator.connection, ok = false, on = false;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || (c && c.saveData)) return;
+      var v = document.createElement('video');
+      v.className = 'loop'; v.muted = true; v.playsInline = true; v.preload = 'auto'; v.setAttribute('aria-hidden', 'true');
+      function clear() {   /* the frame's corner is empty, so an opaque corner means no transparency */
+        var k = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+        k.canvas.width = k.canvas.height = 8; k.drawImage(v, 0, 0, 8, 8); return k.getImageData(0, 0, 1, 1).data[3] === 0;
+      }
+      function start() { on = true; h.classList.remove('walk', 'hold'); void h.offsetWidth; v.currentTime = 0; v.play().catch(function () { stop(); }); }
+      function stop() { on = false; v.pause(); v.classList.remove('on'); h.classList.remove('walk', 'hold'); }
+      function sync() {
+        var want = ok && document.body.dataset.slide === '0' && !document.hidden;
+        if (want && !on) start(); else if (!want && on) stop();
+      }
+      v.addEventListener('playing', function () { if (on) { h.classList.remove('hold'); h.classList.add('walk'); v.classList.add('on'); } });
+      v.addEventListener('waiting', function () { h.classList.add('hold'); });
+      v.addEventListener('ended', function () { if (on) start(); });
+      v.addEventListener('canplaythrough', function () {
+        if (!clear()) { v.remove(); v.removeAttribute('src'); return; }
+        ok = true; sync();
+      }, { once: true });
+      function load() { setTimeout(function () { h.appendChild(v); v.src = WINTER ? 'img/loop_bw.webm' : 'img/loop_b.webm'; }, 1900); }
+      if (document.readyState === 'complete') load(); else addEventListener('load', load);
+      new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['data-slide'] });
+      document.addEventListener('visibilitychange', sync);
     })();
   </script>
   <script src="consent.js" defer></script>

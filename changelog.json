@@ -1,6 +1,39 @@
 {
-  "latest": "3.18.1",
+  "latest": "3.18.2",
   "releases": [
+    {
+      "version": "3.18.2",
+      "sections": [
+        {
+          "heading": "Fixed",
+          "lines": [
+            "The app no longer closes by itself while a Walk Boost fills the crate bar with gold.",
+            "Walking history: every day is backed up again, not only the newest. Your phone sends its full history once after this update.",
+            "The step check does less work, to avoid freezes. Your steps are counted the same way."
+          ],
+          "ko": [
+            "워크 부스트로 상자 바가 금색으로 채워지는 동안 앱이 저절로 종료되지 않습니다.",
+            "걷기 기록: 최근 하루만이 아니라 모든 날이 다시 백업됩니다. 업데이트 후 휴대폰이 전체 기록을 한 번 전송합니다.",
+            "앱 멈춤을 줄이기 위해 걸음 확인 작업을 가볍게 했습니다. 걸음 수를 세는 방식은 그대로입니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Rare crates unlock for 1,200 Foot Prints. It was 2,000.",
+            "Key trades cost less: 110, 450 or 675 Foot Prints.",
+            "Restyle: the small picture of your lace or charm is larger and clear.",
+            "Inventory: FOUND shows colors, designs and materials the way Restyle does."
+          ],
+          "ko": [
+            "Rare 상자의 잠금 해제 비용이 2,000에서 1,200 Foot Prints로 줄었습니다.",
+            "열쇠 교환 비용이 줄었습니다: 110, 450 또는 675 Foot Prints.",
+            "스타일 변경: 끈이나 참의 작은 그림이 더 크고 선명해졌습니다.",
+            "인벤토리: 발견 화면에서 색상, 디자인, 소재가 스타일 변경과 같은 모양으로 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.18.1",
       "sections": [

@@ -4,3 +4,5 @@
 # every AdMob publisher - not a secret).
 # Must stay at the ROOT of the developer website declared on the Play listing.
 google.com, pub-7625636929894650, DIRECT, f08c47fec0942fa0
+# PubMatic (approved 2026-12-28).
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace

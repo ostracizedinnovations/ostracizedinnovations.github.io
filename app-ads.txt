@@ -6,3 +6,5 @@
 google.com, pub-7625636929894650, DIRECT, f08c47fec0942fa0
 # PubMatic (approved 2026-12-28).
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+# OpenX (approved 2026-12-28). RESELLER: OpenX's sellers.json lists the account as INTERMEDIARY.
+openx.com, 698960129, RESELLER, 6a698e2ec38604c6

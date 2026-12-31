@@ -1,6 +1,44 @@
 {
-  "latest": "3.20.0",
+  "latest": "3.21.0",
   "releases": [
+    {
+      "version": "3.21.0",
+      "sections": [
+        {
+          "heading": "New",
+          "lines": [
+            "FOUND has links to each part. Under Shoes, Laces and Charms, tap Colors, Designs, Materials, Winter, Models, Figures or Effects to go straight there. The links stay at the top and show how many you have found."
+          ],
+          "ko": [
+            "발견 화면에 부분별 바로가기가 생겼습니다. 신발, 끈, 참 아래에서 색상, 디자인, 소재, 겨울, 모델, 피규어, 효과를 누르면 바로 이동합니다. 바로가기는 위쪽에 고정되며 몇 개를 찾았는지 보여 줍니다."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "lines": [
+            "Every lace and charm effect now starts at Common, including the ones you already have. Raise them with Rarity Gems and Foot Prints.",
+            "Spare Key gives a key of your own walker tier. A stronger effect means a shorter wait.",
+            "The hot end of the goal bar keeps moving while you are not walking.",
+            "An unlocking crate in the crate bar shows only its timer."
+          ],
+          "ko": [
+            "이미 가지고 있는 것을 포함해 모든 끈과 참 효과가 이제 Common에서 시작합니다. Rarity Gem과 Foot Prints로 올릴 수 있습니다.",
+            "예비 열쇠가 내 워커 티어와 같은 티어의 열쇠를 줍니다. 효과가 강할수록 기다리는 상자 수가 줄어듭니다.",
+            "걷지 않을 때도 목표 바의 뜨거운 끝부분이 계속 움직입니다.",
+            "상자 바에서 잠금 해제 중인 상자는 타이머만 표시합니다."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "lines": [
+            "Every tile in FOUND and on the Restyle screen has one even border."
+          ],
+          "ko": [
+            "발견과 스타일 변경 화면의 모든 타일 테두리 두께가 고르게 표시됩니다."
+          ]
+        }
+      ]
+    },
     {
       "version": "3.20.0",
       "sections": [
